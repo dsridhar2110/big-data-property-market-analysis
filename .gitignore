@@ -40,6 +40,6 @@ metastore_db/
 derby.log
 *.log
 
-# Optional: uncomment to exclude large datasets from the repo
-# (e.g. if nsw_property_price.csv is very large and hosted elsewhere)
-# dataset/*.csv
+# Large dataset — host elsewhere (e.g. Google Drive, OneDrive, Moodle)
+# Download and place nsw_property_price.csv in dataset/ before running
+dataset/nsw_property_price.csv

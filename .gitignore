@@ -1,0 +1,45 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env
+.env.local
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+.cursor/
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+*.egg
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Spark / logs (if generated locally)
+spark-warehouse/
+metastore_db/
+derby.log
+*.log
+
+# Optional: uncomment to exclude large datasets from the repo
+# (e.g. if nsw_property_price.csv is very large and hosted elsewhere)
+# dataset/*.csv

@@ -1,0 +1,105 @@
+{
+  "n_train": 523683,
+  "n_test": 40099,
+  "test_years": "2022-2024",
+  "target": "log(price)",
+  "algo": "XGBoost",
+  "regularization": "L1 (alpha=0.1) + L2 (lambda=1.0)",
+  "model": {
+    "name": "MarketLens model",
+    "mae": 427521,
+    "medae": 179016,
+    "med_ape": 22.6,
+    "r2_log": 0.582,
+    "r2_price": 0.261
+  },
+  "baseline": {
+    "name": "Location-median baseline",
+    "mae": 756139,
+    "medae": 430000,
+    "med_ape": 52.9,
+    "r2_log": -0.532,
+    "r2_price": -0.112
+  },
+  "med_ape_by_type": {
+    "house": 23.5,
+    "unit": 20.8
+  },
+  "med_ape_by_band": {
+    "<$500K": {
+      "med_ape": 30.0,
+      "n": 7520
+    },
+    "$500K-$1M": {
+      "med_ape": 17.2,
+      "n": 17397
+    },
+    "$1M-$2M": {
+      "med_ape": 24.5,
+      "n": 10204
+    },
+    "$2M+": {
+      "med_ape": 33.6,
+      "n": 4978
+    }
+  },
+  "features": {
+    "categorical": [
+      "property_type",
+      "zoning",
+      "purpose_class",
+      "season",
+      "council_id"
+    ],
+    "numeric": [
+      "area_sqm",
+      "contract_year",
+      "contract_month",
+      "postcode_te"
+    ]
+  },
+  "importances": [
+    {
+      "feature": "Sale year",
+      "importance": 0.5092
+    },
+    {
+      "feature": "Location (post code)",
+      "importance": 0.2953
+    },
+    {
+      "feature": "Council",
+      "importance": 0.1995
+    },
+    {
+      "feature": "Land area (sqm)",
+      "importance": 0.1734
+    },
+    {
+      "feature": "Zoning",
+      "importance": 0.1344
+    },
+    {
+      "feature": "Purpose",
+      "importance": 0.0736
+    },
+    {
+      "feature": "Sale month",
+      "importance": 0.0378
+    },
+    {
+      "feature": "Property type",
+      "importance": 0.0163
+    },
+    {
+      "feature": "Season",
+      "importance": 0.0018
+    }
+  ],
+  "charts": [
+    "pred_vs_actual.png",
+    "ape_hist.png",
+    "importance.png",
+    "ape_by_band.png"
+  ]
+}

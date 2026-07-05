@@ -1,0 +1,25 @@
+{
+  "n_total": 4697963,
+  "last_year": 2023,
+  "year_min": 1990,
+  "year_max": 2024,
+  "median_house": 922500,
+  "median_unit": 745000,
+  "yoy_house_pct": 1.9,
+  "yoy_unit_pct": 2.1,
+  "n_post_codes": 698,
+  "n_councils": 227,
+  "model_med_ape": 22.6,
+  "model_r2_log": 0.582,
+  "n_flagged": 36981,
+  "n_scored": 323332,
+  "top_mover": {
+    "post_code": "2653",
+    "cagr_pct": 19.7,
+    "median_now": 540000,
+    "median_then": 220000,
+    "from_year": 2018,
+    "to_year": 2023,
+    "n": 447
+  }
+}

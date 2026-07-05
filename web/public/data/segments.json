@@ -1,0 +1,3183 @@
+{
+  "last_year": 2023,
+  "segments": [
+    {
+      "post_code": "2765",
+      "median": 844990,
+      "n": 2858,
+      "yoy_pct": -8.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2170",
+      "median": 727000,
+      "n": 1918,
+      "yoy_pct": 3.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2155",
+      "median": 1390000,
+      "n": 1724,
+      "yoy_pct": 20.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2145",
+      "median": 770000,
+      "n": 1511,
+      "yoy_pct": -6.1,
+      "type": "unit"
+    },
+    {
+      "post_code": "2250",
+      "median": 800000,
+      "n": 1509,
+      "yoy_pct": -2.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2150",
+      "median": 775000,
+      "n": 1481,
+      "yoy_pct": 10.6,
+      "type": "unit"
+    },
+    {
+      "post_code": "2560",
+      "median": 740000,
+      "n": 1456,
+      "yoy_pct": 0.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2650",
+      "median": 570000,
+      "n": 1396,
+      "yoy_pct": 14.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2259",
+      "median": 750000,
+      "n": 1349,
+      "yoy_pct": -2.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2340",
+      "median": 480000,
+      "n": 1317,
+      "yoy_pct": 13.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2148",
+      "median": 840000,
+      "n": 1287,
+      "yoy_pct": 10.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2570",
+      "median": 960000,
+      "n": 1273,
+      "yoy_pct": 0.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2480",
+      "median": 500000,
+      "n": 1179,
+      "yoy_pct": -23.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2444",
+      "median": 765000,
+      "n": 1166,
+      "yoy_pct": -1.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2620",
+      "median": 650000,
+      "n": 1152,
+      "yoy_pct": 10.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2261",
+      "median": 860000,
+      "n": 1149,
+      "yoy_pct": -4.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2540",
+      "median": 770000,
+      "n": 1107,
+      "yoy_pct": -3.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2640",
+      "median": 530000,
+      "n": 1059,
+      "yoy_pct": 10.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2750",
+      "median": 720000,
+      "n": 1058,
+      "yoy_pct": 1.4,
+      "type": "unit"
+    },
+    {
+      "post_code": "2000",
+      "median": 1285000,
+      "n": 1034,
+      "yoy_pct": -3.0,
+      "type": "unit"
+    },
+    {
+      "post_code": "2065",
+      "median": 1350000,
+      "n": 1013,
+      "yoy_pct": 0.0,
+      "type": "unit"
+    },
+    {
+      "post_code": "2795",
+      "median": 633000,
+      "n": 995,
+      "yoy_pct": -4.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2153",
+      "median": 1480000,
+      "n": 985,
+      "yoy_pct": 2.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2747",
+      "median": 820000,
+      "n": 981,
+      "yoy_pct": 2.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2113",
+      "median": 980000,
+      "n": 965,
+      "yoy_pct": -3.9,
+      "type": "unit"
+    },
+    {
+      "post_code": "2830",
+      "median": 540000,
+      "n": 963,
+      "yoy_pct": 9.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2077",
+      "median": 752000,
+      "n": 961,
+      "yoy_pct": 0.9,
+      "type": "unit"
+    },
+    {
+      "post_code": "2800",
+      "median": 680000,
+      "n": 949,
+      "yoy_pct": 1.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2017",
+      "median": 951000,
+      "n": 911,
+      "yoy_pct": 0.1,
+      "type": "unit"
+    },
+    {
+      "post_code": "2500",
+      "median": 800000,
+      "n": 910,
+      "yoy_pct": 0.0,
+      "type": "unit"
+    },
+    {
+      "post_code": "2320",
+      "median": 695000,
+      "n": 894,
+      "yoy_pct": 2.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2450",
+      "median": 725000,
+      "n": 884,
+      "yoy_pct": -2.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2127",
+      "median": 750000,
+      "n": 872,
+      "yoy_pct": 0.5,
+      "type": "unit"
+    },
+    {
+      "post_code": "2112",
+      "median": 880000,
+      "n": 861,
+      "yoy_pct": -5.8,
+      "type": "unit"
+    },
+    {
+      "post_code": "2179",
+      "median": 720000,
+      "n": 858,
+      "yoy_pct": 0.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2760",
+      "median": 700000,
+      "n": 847,
+      "yoy_pct": -1.4,
+      "type": "unit"
+    },
+    {
+      "post_code": "2770",
+      "median": 660000,
+      "n": 826,
+      "yoy_pct": 0.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2200",
+      "median": 581227,
+      "n": 819,
+      "yoy_pct": -8.5,
+      "type": "unit"
+    },
+    {
+      "post_code": "2217",
+      "median": 799999,
+      "n": 815,
+      "yoy_pct": 6.7,
+      "type": "unit"
+    },
+    {
+      "post_code": "2010",
+      "median": 1100000,
+      "n": 813,
+      "yoy_pct": -13.7,
+      "type": "unit"
+    },
+    {
+      "post_code": "2430",
+      "median": 560000,
+      "n": 803,
+      "yoy_pct": -4.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2099",
+      "median": 1050000,
+      "n": 781,
+      "yoy_pct": -1.9,
+      "type": "unit"
+    },
+    {
+      "post_code": "2287",
+      "median": 720000,
+      "n": 779,
+      "yoy_pct": 0.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2066",
+      "median": 942000,
+      "n": 764,
+      "yoy_pct": -5.3,
+      "type": "unit"
+    },
+    {
+      "post_code": "2325",
+      "median": 565000,
+      "n": 748,
+      "yoy_pct": -2.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2762",
+      "median": 959490,
+      "n": 737,
+      "yoy_pct": 35.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2580",
+      "median": 625000,
+      "n": 736,
+      "yoy_pct": -1.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2026",
+      "median": 1850000,
+      "n": 729,
+      "yoy_pct": 8.8,
+      "type": "unit"
+    },
+    {
+      "post_code": "2121",
+      "median": 870000,
+      "n": 728,
+      "yoy_pct": -8.4,
+      "type": "unit"
+    },
+    {
+      "post_code": "2232",
+      "median": 955000,
+      "n": 726,
+      "yoy_pct": -9.0,
+      "type": "unit"
+    },
+    {
+      "post_code": "2011",
+      "median": 975000,
+      "n": 720,
+      "yoy_pct": -0.7,
+      "type": "unit"
+    },
+    {
+      "post_code": "2229",
+      "median": 1455000,
+      "n": 706,
+      "yoy_pct": -13.9,
+      "type": "unit"
+    },
+    {
+      "post_code": "2230",
+      "median": 1350000,
+      "n": 705,
+      "yoy_pct": -0.7,
+      "type": "unit"
+    },
+    {
+      "post_code": "2486",
+      "median": 850000,
+      "n": 699,
+      "yoy_pct": 1.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2141",
+      "median": 799888,
+      "n": 691,
+      "yoy_pct": -3.6,
+      "type": "unit"
+    },
+    {
+      "post_code": "2285",
+      "median": 730000,
+      "n": 690,
+      "yoy_pct": 1.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2350",
+      "median": 485000,
+      "n": 680,
+      "yoy_pct": 3.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2154",
+      "median": 1850000,
+      "n": 677,
+      "yoy_pct": 3.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2428",
+      "median": 690000,
+      "n": 676,
+      "yoy_pct": -2.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2478",
+      "median": 900000,
+      "n": 673,
+      "yoy_pct": -16.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2205",
+      "median": 760000,
+      "n": 660,
+      "yoy_pct": 2.0,
+      "type": "unit"
+    },
+    {
+      "post_code": "2220",
+      "median": 763000,
+      "n": 660,
+      "yoy_pct": -0.9,
+      "type": "unit"
+    },
+    {
+      "post_code": "2527",
+      "median": 790000,
+      "n": 659,
+      "yoy_pct": -3.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2031",
+      "median": 1350000,
+      "n": 657,
+      "yoy_pct": 2.3,
+      "type": "unit"
+    },
+    {
+      "post_code": "2166",
+      "median": 880000,
+      "n": 654,
+      "yoy_pct": 3.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2088",
+      "median": 2130000,
+      "n": 652,
+      "yoy_pct": -3.2,
+      "type": "unit"
+    },
+    {
+      "post_code": "2257",
+      "median": 1025000,
+      "n": 635,
+      "yoy_pct": -6.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2290",
+      "median": 835000,
+      "n": 635,
+      "yoy_pct": -2.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2142",
+      "median": 594500,
+      "n": 606,
+      "yoy_pct": -7.8,
+      "type": "unit"
+    },
+    {
+      "post_code": "2460",
+      "median": 475000,
+      "n": 605,
+      "yoy_pct": 4.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2541",
+      "median": 670000,
+      "n": 603,
+      "yoy_pct": -4.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2144",
+      "median": 656120,
+      "n": 595,
+      "yoy_pct": -0.6,
+      "type": "unit"
+    },
+    {
+      "post_code": "2530",
+      "median": 770000,
+      "n": 579,
+      "yoy_pct": -10.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2322",
+      "median": 690000,
+      "n": 577,
+      "yoy_pct": 4.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2324",
+      "median": 642000,
+      "n": 572,
+      "yoy_pct": -0.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2850",
+      "median": 635000,
+      "n": 570,
+      "yoy_pct": -5.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2165",
+      "median": 875000,
+      "n": 569,
+      "yoy_pct": 2.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2321",
+      "median": 670000,
+      "n": 569,
+      "yoy_pct": 3.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2565",
+      "median": 900000,
+      "n": 567,
+      "yoy_pct": 5.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2147",
+      "median": 1000000,
+      "n": 564,
+      "yoy_pct": 5.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2160",
+      "median": 738000,
+      "n": 564,
+      "yoy_pct": -1.6,
+      "type": "unit"
+    },
+    {
+      "post_code": "2567",
+      "median": 1011000,
+      "n": 560,
+      "yoy_pct": 3.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2140",
+      "median": 640000,
+      "n": 559,
+      "yoy_pct": -1.5,
+      "type": "unit"
+    },
+    {
+      "post_code": "2536",
+      "median": 740000,
+      "n": 551,
+      "yoy_pct": -0.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2216",
+      "median": 745000,
+      "n": 550,
+      "yoy_pct": -1.3,
+      "type": "unit"
+    },
+    {
+      "post_code": "2122",
+      "median": 1465000,
+      "n": 542,
+      "yoy_pct": -7.3,
+      "type": "unit"
+    },
+    {
+      "post_code": "2067",
+      "median": 1560000,
+      "n": 539,
+      "yoy_pct": -3.7,
+      "type": "unit"
+    },
+    {
+      "post_code": "2756",
+      "median": 925000,
+      "n": 535,
+      "yoy_pct": -1.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2557",
+      "median": 975000,
+      "n": 534,
+      "yoy_pct": -3.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2763",
+      "median": 1030000,
+      "n": 534,
+      "yoy_pct": 13.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2035",
+      "median": 1350000,
+      "n": 530,
+      "yoy_pct": -15.9,
+      "type": "unit"
+    },
+    {
+      "post_code": "2880",
+      "median": 195000,
+      "n": 528,
+      "yoy_pct": 2.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2161",
+      "median": 910000,
+      "n": 524,
+      "yoy_pct": 3.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2118",
+      "median": 1000000,
+      "n": 523,
+      "yoy_pct": -5.7,
+      "type": "unit"
+    },
+    {
+      "post_code": "2137",
+      "median": 1500000,
+      "n": 516,
+      "yoy_pct": -15.5,
+      "type": "unit"
+    },
+    {
+      "post_code": "2036",
+      "median": 1375000,
+      "n": 506,
+      "yoy_pct": 14.6,
+      "type": "unit"
+    },
+    {
+      "post_code": "2251",
+      "median": 1235000,
+      "n": 505,
+      "yoy_pct": -1.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2114",
+      "median": 848000,
+      "n": 503,
+      "yoy_pct": -3.1,
+      "type": "unit"
+    },
+    {
+      "post_code": "2195",
+      "median": 416000,
+      "n": 500,
+      "yoy_pct": -4.8,
+      "type": "unit"
+    },
+    {
+      "post_code": "2485",
+      "median": 770000,
+      "n": 498,
+      "yoy_pct": 8.8,
+      "type": "unit"
+    },
+    {
+      "post_code": "2040",
+      "median": 1585000,
+      "n": 492,
+      "yoy_pct": -5.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2529",
+      "median": 940000,
+      "n": 489,
+      "yoy_pct": 0.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2131",
+      "median": 815000,
+      "n": 488,
+      "yoy_pct": 2.0,
+      "type": "unit"
+    },
+    {
+      "post_code": "2260",
+      "median": 1420000,
+      "n": 483,
+      "yoy_pct": -6.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2228",
+      "median": 1150000,
+      "n": 473,
+      "yoy_pct": 4.5,
+      "type": "unit"
+    },
+    {
+      "post_code": "2076",
+      "median": 2060500,
+      "n": 468,
+      "yoy_pct": 4.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2138",
+      "median": 970000,
+      "n": 468,
+      "yoy_pct": -0.5,
+      "type": "unit"
+    },
+    {
+      "post_code": "2210",
+      "median": 1212000,
+      "n": 467,
+      "yoy_pct": 1.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2020",
+      "median": 890000,
+      "n": 465,
+      "yoy_pct": -1.8,
+      "type": "unit"
+    },
+    {
+      "post_code": "2263",
+      "median": 720000,
+      "n": 465,
+      "yoy_pct": -1.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2207",
+      "median": 1068000,
+      "n": 463,
+      "yoy_pct": -8.3,
+      "type": "unit"
+    },
+    {
+      "post_code": "2018",
+      "median": 885000,
+      "n": 460,
+      "yoy_pct": 4.1,
+      "type": "unit"
+    },
+    {
+      "post_code": "2330",
+      "median": 629000,
+      "n": 456,
+      "yoy_pct": 1.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2194",
+      "median": 648000,
+      "n": 455,
+      "yoy_pct": 0.5,
+      "type": "unit"
+    },
+    {
+      "post_code": "2323",
+      "median": 675000,
+      "n": 455,
+      "yoy_pct": -0.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2046",
+      "median": 1785000,
+      "n": 451,
+      "yoy_pct": 9.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2060",
+      "median": 1180000,
+      "n": 447,
+      "yoy_pct": -10.9,
+      "type": "unit"
+    },
+    {
+      "post_code": "2233",
+      "median": 1210000,
+      "n": 445,
+      "yoy_pct": -2.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2680",
+      "median": 520000,
+      "n": 445,
+      "yoy_pct": 0.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2539",
+      "median": 885000,
+      "n": 444,
+      "yoy_pct": -4.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2333",
+      "median": 450000,
+      "n": 441,
+      "yoy_pct": 5.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2134",
+      "median": 1002000,
+      "n": 432,
+      "yoy_pct": 2.5,
+      "type": "unit"
+    },
+    {
+      "post_code": "2204",
+      "median": 1350000,
+      "n": 432,
+      "yoy_pct": 3.8,
+      "type": "unit"
+    },
+    {
+      "post_code": "2484",
+      "median": 800000,
+      "n": 427,
+      "yoy_pct": -2.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2075",
+      "median": 2400000,
+      "n": 425,
+      "yoy_pct": 0.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2571",
+      "median": 840000,
+      "n": 417,
+      "yoy_pct": 12.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2074",
+      "median": 2347000,
+      "n": 414,
+      "yoy_pct": -0.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2135",
+      "median": 910000,
+      "n": 413,
+      "yoy_pct": 2.2,
+      "type": "unit"
+    },
+    {
+      "post_code": "2280",
+      "median": 840000,
+      "n": 411,
+      "yoy_pct": -4.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2042",
+      "median": 1500000,
+      "n": 407,
+      "yoy_pct": 2.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2315",
+      "median": 900000,
+      "n": 406,
+      "yoy_pct": 0.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2440",
+      "median": 520000,
+      "n": 404,
+      "yoy_pct": 8.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2283",
+      "median": 750000,
+      "n": 402,
+      "yoy_pct": 0.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2015",
+      "median": 985000,
+      "n": 401,
+      "yoy_pct": -0.5,
+      "type": "unit"
+    },
+    {
+      "post_code": "2168",
+      "median": 840000,
+      "n": 401,
+      "yoy_pct": 2.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2196",
+      "median": 970000,
+      "n": 398,
+      "yoy_pct": -1.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2093",
+      "median": 1825000,
+      "n": 394,
+      "yoy_pct": -15.5,
+      "type": "unit"
+    },
+    {
+      "post_code": "2745",
+      "median": 1000000,
+      "n": 394,
+      "yoy_pct": 0.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2021",
+      "median": 2200000,
+      "n": 386,
+      "yoy_pct": -4.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2176",
+      "median": 1085000,
+      "n": 383,
+      "yoy_pct": -1.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2264",
+      "median": 765000,
+      "n": 381,
+      "yoy_pct": -1.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2117",
+      "median": 1460000,
+      "n": 380,
+      "yoy_pct": 6.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2761",
+      "median": 875000,
+      "n": 379,
+      "yoy_pct": 3.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2300",
+      "median": 940000,
+      "n": 377,
+      "yoy_pct": 3.3,
+      "type": "unit"
+    },
+    {
+      "post_code": "2262",
+      "median": 685000,
+      "n": 376,
+      "yoy_pct": -4.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2575",
+      "median": 970000,
+      "n": 376,
+      "yoy_pct": -0.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2641",
+      "median": 440000,
+      "n": 376,
+      "yoy_pct": 9.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2487",
+      "median": 1350000,
+      "n": 375,
+      "yoy_pct": 2.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2577",
+      "median": 1165000,
+      "n": 374,
+      "yoy_pct": 1.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2095",
+      "median": 1785000,
+      "n": 368,
+      "yoy_pct": -18.9,
+      "type": "unit"
+    },
+    {
+      "post_code": "2089",
+      "median": 1300000,
+      "n": 365,
+      "yoy_pct": 2.0,
+      "type": "unit"
+    },
+    {
+      "post_code": "2304",
+      "median": 775000,
+      "n": 363,
+      "yoy_pct": 2.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2566",
+      "median": 840000,
+      "n": 360,
+      "yoy_pct": 0.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2034",
+      "median": 1780000,
+      "n": 357,
+      "yoy_pct": 11.3,
+      "type": "unit"
+    },
+    {
+      "post_code": "2151",
+      "median": 785000,
+      "n": 357,
+      "yoy_pct": -20.3,
+      "type": "unit"
+    },
+    {
+      "post_code": "2223",
+      "median": 1125000,
+      "n": 356,
+      "yoy_pct": -12.7,
+      "type": "unit"
+    },
+    {
+      "post_code": "2528",
+      "median": 760000,
+      "n": 352,
+      "yoy_pct": -0.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2111",
+      "median": 1250000,
+      "n": 349,
+      "yoy_pct": 2.9,
+      "type": "unit"
+    },
+    {
+      "post_code": "2213",
+      "median": 1300000,
+      "n": 348,
+      "yoy_pct": 1.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2289",
+      "median": 904500,
+      "n": 348,
+      "yoy_pct": -2.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2790",
+      "median": 500000,
+      "n": 347,
+      "yoy_pct": 1.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2360",
+      "median": 374044,
+      "n": 344,
+      "yoy_pct": 1.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2146",
+      "median": 900000,
+      "n": 342,
+      "yoy_pct": 7.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2037",
+      "median": 1400000,
+      "n": 340,
+      "yoy_pct": -15.2,
+      "type": "unit"
+    },
+    {
+      "post_code": "2022",
+      "median": 1480000,
+      "n": 336,
+      "yoy_pct": -12.9,
+      "type": "unit"
+    },
+    {
+      "post_code": "2100",
+      "median": 1780000,
+      "n": 335,
+      "yoy_pct": 3.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2234",
+      "median": 1400000,
+      "n": 334,
+      "yoy_pct": -1.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2518",
+      "median": 940000,
+      "n": 334,
+      "yoy_pct": 8.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2446",
+      "median": 720000,
+      "n": 331,
+      "yoy_pct": 4.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2171",
+      "median": 1055000,
+      "n": 328,
+      "yoy_pct": -0.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2256",
+      "median": 870000,
+      "n": 328,
+      "yoy_pct": -8.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2090",
+      "median": 1500000,
+      "n": 327,
+      "yoy_pct": -6.2,
+      "type": "unit"
+    },
+    {
+      "post_code": "2576",
+      "median": 1550000,
+      "n": 326,
+      "yoy_pct": -13.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2068",
+      "median": 2875000,
+      "n": 325,
+      "yoy_pct": -3.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2009",
+      "median": 1229000,
+      "n": 323,
+      "yoy_pct": 7.8,
+      "type": "unit"
+    },
+    {
+      "post_code": "2550",
+      "median": 670000,
+      "n": 318,
+      "yoy_pct": 3.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2533",
+      "median": 1220000,
+      "n": 310,
+      "yoy_pct": -11.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2041",
+      "median": 2200000,
+      "n": 308,
+      "yoy_pct": -0.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2073",
+      "median": 2575000,
+      "n": 307,
+      "yoy_pct": 2.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2780",
+      "median": 820000,
+      "n": 307,
+      "yoy_pct": -3.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2120",
+      "median": 1716000,
+      "n": 305,
+      "yoy_pct": 8.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2777",
+      "median": 865000,
+      "n": 299,
+      "yoy_pct": -3.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2019",
+      "median": 975000,
+      "n": 295,
+      "yoy_pct": -2.0,
+      "type": "unit"
+    },
+    {
+      "post_code": "2101",
+      "median": 1650000,
+      "n": 293,
+      "yoy_pct": -2.9,
+      "type": "unit"
+    },
+    {
+      "post_code": "2203",
+      "median": 910001,
+      "n": 292,
+      "yoy_pct": 1.1,
+      "type": "unit"
+    },
+    {
+      "post_code": "2380",
+      "median": 475000,
+      "n": 292,
+      "yoy_pct": 21.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2282",
+      "median": 910000,
+      "n": 291,
+      "yoy_pct": -6.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2710",
+      "median": 340000,
+      "n": 291,
+      "yoy_pct": 7.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2107",
+      "median": 2500000,
+      "n": 290,
+      "yoy_pct": 1.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2190",
+      "median": 1200000,
+      "n": 290,
+      "yoy_pct": 0.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2212",
+      "median": 1280000,
+      "n": 290,
+      "yoy_pct": 2.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2537",
+      "median": 820000,
+      "n": 290,
+      "yoy_pct": 0.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2193",
+      "median": 1028000,
+      "n": 289,
+      "yoy_pct": 23.1,
+      "type": "unit"
+    },
+    {
+      "post_code": "2768",
+      "median": 1455000,
+      "n": 284,
+      "yoy_pct": 9.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2211",
+      "median": 1270000,
+      "n": 283,
+      "yoy_pct": 3.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2731",
+      "median": 490000,
+      "n": 283,
+      "yoy_pct": 10.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2047",
+      "median": 1425000,
+      "n": 282,
+      "yoy_pct": -13.6,
+      "type": "unit"
+    },
+    {
+      "post_code": "2219",
+      "median": 1226000,
+      "n": 282,
+      "yoy_pct": 4.7,
+      "type": "unit"
+    },
+    {
+      "post_code": "2470",
+      "median": 460000,
+      "n": 279,
+      "yoy_pct": -3.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2594",
+      "median": 475000,
+      "n": 279,
+      "yoy_pct": 5.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2769",
+      "median": 1480000,
+      "n": 279,
+      "yoy_pct": 1.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2096",
+      "median": 1550000,
+      "n": 276,
+      "yoy_pct": 6.9,
+      "type": "unit"
+    },
+    {
+      "post_code": "2870",
+      "median": 445000,
+      "n": 276,
+      "yoy_pct": 12.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2281",
+      "median": 900000,
+      "n": 275,
+      "yoy_pct": -10.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2464",
+      "median": 880000,
+      "n": 275,
+      "yoy_pct": -4.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2582",
+      "median": 805900,
+      "n": 275,
+      "yoy_pct": 4.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2199",
+      "median": 1020000,
+      "n": 266,
+      "yoy_pct": 3.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2043",
+      "median": 1100000,
+      "n": 265,
+      "yoy_pct": 4.8,
+      "type": "unit"
+    },
+    {
+      "post_code": "2456",
+      "median": 860000,
+      "n": 265,
+      "yoy_pct": -0.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2164",
+      "median": 990000,
+      "n": 264,
+      "yoy_pct": 0.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2481",
+      "median": 1650000,
+      "n": 262,
+      "yoy_pct": -14.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2227",
+      "median": 1460000,
+      "n": 261,
+      "yoy_pct": 11.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2069",
+      "median": 2550000,
+      "n": 259,
+      "yoy_pct": -12.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2759",
+      "median": 942000,
+      "n": 259,
+      "yoy_pct": 3.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2573",
+      "median": 640000,
+      "n": 257,
+      "yoy_pct": -4.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2794",
+      "median": 410000,
+      "n": 257,
+      "yoy_pct": 5.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2452",
+      "median": 750000,
+      "n": 254,
+      "yoy_pct": 2.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2753",
+      "median": 830000,
+      "n": 253,
+      "yoy_pct": -5.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2318",
+      "median": 847500,
+      "n": 252,
+      "yoy_pct": 23.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2546",
+      "median": 820000,
+      "n": 252,
+      "yoy_pct": 0.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2050",
+      "median": 1200000,
+      "n": 250,
+      "yoy_pct": 20.6,
+      "type": "unit"
+    },
+    {
+      "post_code": "2291",
+      "median": 1560000,
+      "n": 250,
+      "yoy_pct": 15.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2174",
+      "median": 1015000,
+      "n": 249,
+      "yoy_pct": 0.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2224",
+      "median": 1665000,
+      "n": 249,
+      "yoy_pct": 2.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2284",
+      "median": 770000,
+      "n": 249,
+      "yoy_pct": -0.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2024",
+      "median": 1950000,
+      "n": 247,
+      "yoy_pct": -18.8,
+      "type": "unit"
+    },
+    {
+      "post_code": "2519",
+      "median": 970000,
+      "n": 246,
+      "yoy_pct": -8.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2400",
+      "median": 330000,
+      "n": 245,
+      "yoy_pct": 18.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2192",
+      "median": 700000,
+      "n": 244,
+      "yoy_pct": -17.6,
+      "type": "unit"
+    },
+    {
+      "post_code": "2007",
+      "median": 805000,
+      "n": 242,
+      "yoy_pct": -1.8,
+      "type": "unit"
+    },
+    {
+      "post_code": "2548",
+      "median": 770000,
+      "n": 242,
+      "yoy_pct": 2.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2305",
+      "median": 965000,
+      "n": 241,
+      "yoy_pct": -2.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2049",
+      "median": 1200000,
+      "n": 238,
+      "yoy_pct": -4.0,
+      "type": "unit"
+    },
+    {
+      "post_code": "2871",
+      "median": 430000,
+      "n": 237,
+      "yoy_pct": 7.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2016",
+      "median": 1325000,
+      "n": 236,
+      "yoy_pct": 2.7,
+      "type": "unit"
+    },
+    {
+      "post_code": "2335",
+      "median": 665000,
+      "n": 235,
+      "yoy_pct": -0.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2767",
+      "median": 920000,
+      "n": 235,
+      "yoy_pct": 4.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2070",
+      "median": 2605000,
+      "n": 234,
+      "yoy_pct": -3.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2221",
+      "median": 1750000,
+      "n": 234,
+      "yoy_pct": 2.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2299",
+      "median": 765000,
+      "n": 233,
+      "yoy_pct": 2.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2023",
+      "median": 1800000,
+      "n": 232,
+      "yoy_pct": -18.2,
+      "type": "unit"
+    },
+    {
+      "post_code": "2218",
+      "median": 775000,
+      "n": 230,
+      "yoy_pct": 0.6,
+      "type": "unit"
+    },
+    {
+      "post_code": "2483",
+      "median": 1075000,
+      "n": 230,
+      "yoy_pct": -14.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2749",
+      "median": 860000,
+      "n": 226,
+      "yoy_pct": 2.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2162",
+      "median": 1070000,
+      "n": 224,
+      "yoy_pct": 8.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2526",
+      "median": 872500,
+      "n": 223,
+      "yoy_pct": -3.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2126",
+      "median": 2150000,
+      "n": 222,
+      "yoy_pct": 10.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2097",
+      "median": 2000000,
+      "n": 221,
+      "yoy_pct": -3.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2517",
+      "median": 1160000,
+      "n": 221,
+      "yoy_pct": -3.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2030",
+      "median": 4000000,
+      "n": 219,
+      "yoy_pct": 19.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2029",
+      "median": 2010000,
+      "n": 218,
+      "yoy_pct": -5.4,
+      "type": "unit"
+    },
+    {
+      "post_code": "2429",
+      "median": 539000,
+      "n": 215,
+      "yoy_pct": -1.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2206",
+      "median": 1650000,
+      "n": 213,
+      "yoy_pct": 6.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2477",
+      "median": 830000,
+      "n": 213,
+      "yoy_pct": -7.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2630",
+      "median": 530000,
+      "n": 213,
+      "yoy_pct": -5.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2008",
+      "median": 850000,
+      "n": 209,
+      "yoy_pct": -15.0,
+      "type": "unit"
+    },
+    {
+      "post_code": "2027",
+      "median": 2650000,
+      "n": 209,
+      "yoy_pct": 6.4,
+      "type": "unit"
+    },
+    {
+      "post_code": "2071",
+      "median": 2788000,
+      "n": 209,
+      "yoy_pct": -3.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2337",
+      "median": 470000,
+      "n": 208,
+      "yoy_pct": -2.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2103",
+      "median": 2105000,
+      "n": 207,
+      "yoy_pct": 4.5,
+      "type": "unit"
+    },
+    {
+      "post_code": "2125",
+      "median": 2200000,
+      "n": 205,
+      "yoy_pct": -0.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2208",
+      "median": 1445000,
+      "n": 205,
+      "yoy_pct": -4.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2222",
+      "median": 675000,
+      "n": 205,
+      "yoy_pct": 3.1,
+      "type": "unit"
+    },
+    {
+      "post_code": "2390",
+      "median": 415000,
+      "n": 205,
+      "yoy_pct": 10.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2443",
+      "median": 670000,
+      "n": 204,
+      "yoy_pct": 0.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2209",
+      "median": 1320000,
+      "n": 202,
+      "yoy_pct": 5.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2119",
+      "median": 2355000,
+      "n": 198,
+      "yoy_pct": 14.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2226",
+      "median": 1480000,
+      "n": 198,
+      "yoy_pct": 8.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2265",
+      "median": 740000,
+      "n": 198,
+      "yoy_pct": 14.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2766",
+      "median": 825000,
+      "n": 198,
+      "yoy_pct": 5.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2627",
+      "median": 900000,
+      "n": 196,
+      "yoy_pct": -14.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2072",
+      "median": 1210000,
+      "n": 193,
+      "yoy_pct": 2.1,
+      "type": "unit"
+    },
+    {
+      "post_code": "2463",
+      "median": 700000,
+      "n": 192,
+      "yoy_pct": -3.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2705",
+      "median": 350000,
+      "n": 192,
+      "yoy_pct": -2.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2044",
+      "median": 1450000,
+      "n": 191,
+      "yoy_pct": 2.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2447",
+      "median": 620000,
+      "n": 190,
+      "yoy_pct": 13.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2032",
+      "median": 1250000,
+      "n": 189,
+      "yoy_pct": -13.8,
+      "type": "unit"
+    },
+    {
+      "post_code": "2621",
+      "median": 975000,
+      "n": 187,
+      "yoy_pct": 18.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2152",
+      "median": 950000,
+      "n": 185,
+      "yoy_pct": -0.5,
+      "type": "unit"
+    },
+    {
+      "post_code": "2431",
+      "median": 670000,
+      "n": 184,
+      "yoy_pct": 16.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2515",
+      "median": 1670000,
+      "n": 184,
+      "yoy_pct": -5.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2502",
+      "median": 740000,
+      "n": 183,
+      "yoy_pct": -7.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2370",
+      "median": 350000,
+      "n": 182,
+      "yoy_pct": 1.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2039",
+      "median": 1875000,
+      "n": 178,
+      "yoy_pct": -0.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2033",
+      "median": 975000,
+      "n": 176,
+      "yoy_pct": -17.0,
+      "type": "unit"
+    },
+    {
+      "post_code": "2298",
+      "median": 770000,
+      "n": 176,
+      "yoy_pct": -0.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2025",
+      "median": 3050000,
+      "n": 175,
+      "yoy_pct": 8.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2062",
+      "median": 1440000,
+      "n": 175,
+      "yoy_pct": -14.0,
+      "type": "unit"
+    },
+    {
+      "post_code": "2106",
+      "median": 1900000,
+      "n": 175,
+      "yoy_pct": -2.6,
+      "type": "unit"
+    },
+    {
+      "post_code": "2038",
+      "median": 1750000,
+      "n": 173,
+      "yoy_pct": 1.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2115",
+      "median": 1510000,
+      "n": 173,
+      "yoy_pct": 11.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2061",
+      "median": 2210000,
+      "n": 171,
+      "yoy_pct": 26.3,
+      "type": "unit"
+    },
+    {
+      "post_code": "2064",
+      "median": 1125000,
+      "n": 170,
+      "yoy_pct": -2.2,
+      "type": "unit"
+    },
+    {
+      "post_code": "2448",
+      "median": 625000,
+      "n": 170,
+      "yoy_pct": -0.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2156",
+      "median": 2675000,
+      "n": 169,
+      "yoy_pct": -4.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2590",
+      "median": 400000,
+      "n": 166,
+      "yoy_pct": 9.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2720",
+      "median": 425000,
+      "n": 165,
+      "yoy_pct": -1.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2136",
+      "median": 799000,
+      "n": 164,
+      "yoy_pct": -35.3,
+      "type": "unit"
+    },
+    {
+      "post_code": "2319",
+      "median": 690000,
+      "n": 164,
+      "yoy_pct": 2.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2327",
+      "median": 550000,
+      "n": 164,
+      "yoy_pct": -4.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2372",
+      "median": 405000,
+      "n": 164,
+      "yoy_pct": 8.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2646",
+      "median": 415000,
+      "n": 164,
+      "yoy_pct": 3.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2652",
+      "median": 450000,
+      "n": 164,
+      "yoy_pct": 7.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2085",
+      "median": 2033000,
+      "n": 163,
+      "yoy_pct": -2.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2087",
+      "median": 2280000,
+      "n": 163,
+      "yoy_pct": 3.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2086",
+      "median": 2120000,
+      "n": 162,
+      "yoy_pct": 3.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2102",
+      "median": 1725000,
+      "n": 162,
+      "yoy_pct": 7.3,
+      "type": "unit"
+    },
+    {
+      "post_code": "2564",
+      "median": 738000,
+      "n": 161,
+      "yoy_pct": 2.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2820",
+      "median": 325000,
+      "n": 161,
+      "yoy_pct": 10.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2317",
+      "median": 855000,
+      "n": 159,
+      "yoy_pct": -2.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2666",
+      "median": 385000,
+      "n": 159,
+      "yoy_pct": -0.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2167",
+      "median": 865000,
+      "n": 157,
+      "yoy_pct": 4.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2110",
+      "median": 2500000,
+      "n": 156,
+      "yoy_pct": -24.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2445",
+      "median": 860000,
+      "n": 156,
+      "yoy_pct": 14.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2754",
+      "median": 800000,
+      "n": 156,
+      "yoy_pct": 0.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2343",
+      "median": 335000,
+      "n": 155,
+      "yoy_pct": -0.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2422",
+      "median": 545000,
+      "n": 155,
+      "yoy_pct": -6.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2163",
+      "median": 730000,
+      "n": 154,
+      "yoy_pct": -2.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2774",
+      "median": 955000,
+      "n": 152,
+      "yoy_pct": 0.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2303",
+      "median": 1150000,
+      "n": 151,
+      "yoy_pct": -6.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2583",
+      "median": 518000,
+      "n": 148,
+      "yoy_pct": 12.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2489",
+      "median": 1100000,
+      "n": 147,
+      "yoy_pct": -8.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2508",
+      "median": 1150000,
+      "n": 147,
+      "yoy_pct": -5.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2173",
+      "median": 1030000,
+      "n": 146,
+      "yoy_pct": 1.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2700",
+      "median": 318000,
+      "n": 145,
+      "yoy_pct": 11.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2158",
+      "median": 1800000,
+      "n": 144,
+      "yoy_pct": 3.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2198",
+      "median": 1173000,
+      "n": 141,
+      "yoy_pct": 4.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2133",
+      "median": 1180000,
+      "n": 140,
+      "yoy_pct": -10.6,
+      "type": "unit"
+    },
+    {
+      "post_code": "2048",
+      "median": 1655500,
+      "n": 138,
+      "yoy_pct": 14.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2535",
+      "median": 1390000,
+      "n": 138,
+      "yoy_pct": -16.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2130",
+      "median": 1080000,
+      "n": 136,
+      "yoy_pct": 21.1,
+      "type": "unit"
+    },
+    {
+      "post_code": "2474",
+      "median": 490000,
+      "n": 136,
+      "yoy_pct": -10.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2295",
+      "median": 950000,
+      "n": 133,
+      "yoy_pct": -7.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2642",
+      "median": 450000,
+      "n": 133,
+      "yoy_pct": 32.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2671",
+      "median": 390000,
+      "n": 132,
+      "yoy_pct": 20.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2028",
+      "median": 2206000,
+      "n": 131,
+      "yoy_pct": -20.9,
+      "type": "unit"
+    },
+    {
+      "post_code": "2094",
+      "median": 1950000,
+      "n": 131,
+      "yoy_pct": 3.7,
+      "type": "unit"
+    },
+    {
+      "post_code": "2619",
+      "median": 970000,
+      "n": 131,
+      "yoy_pct": -16.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2835",
+      "median": 192500,
+      "n": 131,
+      "yoy_pct": -8.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2132",
+      "median": 1650000,
+      "n": 130,
+      "yoy_pct": 11.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2116",
+      "median": 1400000,
+      "n": 129,
+      "yoy_pct": 6.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2143",
+      "median": 1110000,
+      "n": 129,
+      "yoy_pct": 10.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2525",
+      "median": 940000,
+      "n": 129,
+      "yoy_pct": -4.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2785",
+      "median": 795000,
+      "n": 129,
+      "yoy_pct": -10.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2506",
+      "median": 700000,
+      "n": 128,
+      "yoy_pct": 2.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2558",
+      "median": 780000,
+      "n": 128,
+      "yoy_pct": -6.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2454",
+      "median": 850000,
+      "n": 127,
+      "yoy_pct": -3.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2579",
+      "median": 900000,
+      "n": 126,
+      "yoy_pct": -5.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2079",
+      "median": 1359000,
+      "n": 125,
+      "yoy_pct": -2.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2758",
+      "median": 1300000,
+      "n": 125,
+      "yoy_pct": -11.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2469",
+      "median": 370000,
+      "n": 120,
+      "yoy_pct": -2.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2326",
+      "median": 580000,
+      "n": 118,
+      "yoy_pct": 1.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2427",
+      "median": 710000,
+      "n": 118,
+      "yoy_pct": -3.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2622",
+      "median": 675000,
+      "n": 118,
+      "yoy_pct": 11.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2365",
+      "median": 365000,
+      "n": 116,
+      "yoy_pct": 5.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2752",
+      "median": 1070000,
+      "n": 113,
+      "yoy_pct": -1.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2782",
+      "median": 885000,
+      "n": 113,
+      "yoy_pct": -19.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2572",
+      "median": 870000,
+      "n": 110,
+      "yoy_pct": -6.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2420",
+      "median": 720000,
+      "n": 109,
+      "yoy_pct": 17.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2293",
+      "median": 890000,
+      "n": 108,
+      "yoy_pct": -10.8,
+      "type": "unit"
+    },
+    {
+      "post_code": "2177",
+      "median": 870000,
+      "n": 106,
+      "yoy_pct": 6.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2357",
+      "median": 297500,
+      "n": 105,
+      "yoy_pct": 9.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2714",
+      "median": 489000,
+      "n": 104,
+      "yoy_pct": 4.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2821",
+      "median": 366000,
+      "n": 104,
+      "yoy_pct": 7.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2787",
+      "median": 550000,
+      "n": 103,
+      "yoy_pct": 12.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2482",
+      "median": 1050000,
+      "n": 102,
+      "yoy_pct": -4.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2534",
+      "median": 1535000,
+      "n": 102,
+      "yoy_pct": -1.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2799",
+      "median": 510000,
+      "n": 102,
+      "yoy_pct": 14.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2197",
+      "median": 1100000,
+      "n": 100,
+      "yoy_pct": 3.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2316",
+      "median": 880000,
+      "n": 100,
+      "yoy_pct": -6.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2663",
+      "median": 380000,
+      "n": 98,
+      "yoy_pct": 8.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2713",
+      "median": 320000,
+      "n": 97,
+      "yoy_pct": 10.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2827",
+      "median": 315000,
+      "n": 96,
+      "yoy_pct": 23.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2358",
+      "median": 470000,
+      "n": 95,
+      "yoy_pct": 6.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2258",
+      "median": 880000,
+      "n": 94,
+      "yoy_pct": 5.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2092",
+      "median": 3000000,
+      "n": 92,
+      "yoy_pct": -9.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2647",
+      "median": 520000,
+      "n": 92,
+      "yoy_pct": 6.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2488",
+      "median": 1002800,
+      "n": 89,
+      "yoy_pct": 18.0,
+      "type": "unit"
+    },
+    {
+      "post_code": "2334",
+      "median": 602500,
+      "n": 88,
+      "yoy_pct": -10.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2354",
+      "median": 480000,
+      "n": 88,
+      "yoy_pct": -4.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2643",
+      "median": 452500,
+      "n": 88,
+      "yoy_pct": 8.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2307",
+      "median": 640000,
+      "n": 87,
+      "yoy_pct": 2.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2516",
+      "median": 1475000,
+      "n": 87,
+      "yoy_pct": -1.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2829",
+      "median": 300000,
+      "n": 85,
+      "yoy_pct": 36.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2388",
+      "median": 285000,
+      "n": 84,
+      "yoy_pct": -1.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2574",
+      "median": 990000,
+      "n": 83,
+      "yoy_pct": 2.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2225",
+      "median": 1700000,
+      "n": 82,
+      "yoy_pct": 10.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2292",
+      "median": 832000,
+      "n": 82,
+      "yoy_pct": -3.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2346",
+      "median": 350000,
+      "n": 82,
+      "yoy_pct": 11.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2505",
+      "median": 810000,
+      "n": 81,
+      "yoy_pct": -9.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2549",
+      "median": 920000,
+      "n": 81,
+      "yoy_pct": 15.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2551",
+      "median": 640000,
+      "n": 81,
+      "yoy_pct": 0.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2722",
+      "median": 440000,
+      "n": 81,
+      "yoy_pct": 8.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2063",
+      "median": 4200000,
+      "n": 80,
+      "yoy_pct": 10.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2286",
+      "median": 730000,
+      "n": 80,
+      "yoy_pct": 1.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2852",
+      "median": 560000,
+      "n": 80,
+      "yoy_pct": -12.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2045",
+      "median": 2837000,
+      "n": 79,
+      "yoy_pct": 2.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2578",
+      "median": 1050000,
+      "n": 79,
+      "yoy_pct": -11.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2581",
+      "median": 750000,
+      "n": 77,
+      "yoy_pct": 25.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2877",
+      "median": 270000,
+      "n": 77,
+      "yoy_pct": 8.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2738",
+      "median": 360000,
+      "n": 76,
+      "yoy_pct": 44.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2214",
+      "median": 1205000,
+      "n": 75,
+      "yoy_pct": -0.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2479",
+      "median": 1740000,
+      "n": 74,
+      "yoy_pct": -13.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2776",
+      "median": 899999,
+      "n": 74,
+      "yoy_pct": 5.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2825",
+      "median": 264180,
+      "n": 74,
+      "yoy_pct": 14.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2423",
+      "median": 575000,
+      "n": 73,
+      "yoy_pct": -5.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2586",
+      "median": 495000,
+      "n": 73,
+      "yoy_pct": 41.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2453",
+      "median": 665000,
+      "n": 72,
+      "yoy_pct": 10.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2081",
+      "median": 1440000,
+      "n": 71,
+      "yoy_pct": 1.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2648",
+      "median": 300000,
+      "n": 71,
+      "yoy_pct": -3.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2402",
+      "median": 290000,
+      "n": 70,
+      "yoy_pct": 9.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2644",
+      "median": 397000,
+      "n": 70,
+      "yoy_pct": 16.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2472",
+      "median": 435000,
+      "n": 69,
+      "yoy_pct": 10.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2779",
+      "median": 790000,
+      "n": 69,
+      "yoy_pct": -2.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2701",
+      "median": 437500,
+      "n": 68,
+      "yoy_pct": 4.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2773",
+      "median": 1300000,
+      "n": 67,
+      "yoy_pct": 4.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2849",
+      "median": 460000,
+      "n": 66,
+      "yoy_pct": -8.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2441",
+      "median": 675000,
+      "n": 65,
+      "yoy_pct": -3.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2732",
+      "median": 430000,
+      "n": 65,
+      "yoy_pct": 8.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2824",
+      "median": 265000,
+      "n": 65,
+      "yoy_pct": 23.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2128",
+      "median": 820000,
+      "n": 64,
+      "yoy_pct": -21.9,
+      "type": "unit"
+    },
+    {
+      "post_code": "2831",
+      "median": 850000,
+      "n": 64,
+      "yoy_pct": 61.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2082",
+      "median": 1350000,
+      "n": 63,
+      "yoy_pct": 1.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2711",
+      "median": 270000,
+      "n": 63,
+      "yoy_pct": -3.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2804",
+      "median": 440000,
+      "n": 63,
+      "yoy_pct": 1.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2302",
+      "median": 670000,
+      "n": 62,
+      "yoy_pct": -6.9,
+      "type": "unit"
+    },
+    {
+      "post_code": "2382",
+      "median": 270000,
+      "n": 62,
+      "yoy_pct": -7.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2563",
+      "median": 600000,
+      "n": 62,
+      "yoy_pct": 2.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2786",
+      "median": 710000,
+      "n": 62,
+      "yoy_pct": 0.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2338",
+      "median": 420000,
+      "n": 59,
+      "yoy_pct": 40.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2587",
+      "median": 395000,
+      "n": 59,
+      "yoy_pct": 5.3,
+      "type": "house"
+    },
+    {
+      "post_code": "2866",
+      "median": 525000,
+      "n": 59,
+      "yoy_pct": -7.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2191",
+      "median": 1500000,
+      "n": 58,
+      "yoy_pct": 4.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2775",
+      "median": 640000,
+      "n": 58,
+      "yoy_pct": 20.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2296",
+      "median": 867000,
+      "n": 57,
+      "yoy_pct": -1.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2439",
+      "median": 710000,
+      "n": 57,
+      "yoy_pct": 11.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2329",
+      "median": 385000,
+      "n": 56,
+      "yoy_pct": 4.8,
+      "type": "house"
+    },
+    {
+      "post_code": "2455",
+      "median": 715000,
+      "n": 56,
+      "yoy_pct": 3.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2810",
+      "median": 320000,
+      "n": 56,
+      "yoy_pct": -20.0,
+      "type": "house"
+    },
+    {
+      "post_code": "2294",
+      "median": 902000,
+      "n": 55,
+      "yoy_pct": 1.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2347",
+      "median": 257000,
+      "n": 55,
+      "yoy_pct": 7.1,
+      "type": "house"
+    },
+    {
+      "post_code": "2628",
+      "median": 625000,
+      "n": 55,
+      "yoy_pct": 4.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2651",
+      "median": 460000,
+      "n": 55,
+      "yoy_pct": 12.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2352",
+      "median": 480000,
+      "n": 54,
+      "yoy_pct": 12.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2656",
+      "median": 250000,
+      "n": 53,
+      "yoy_pct": -7.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2783",
+      "median": 766000,
+      "n": 53,
+      "yoy_pct": -1.2,
+      "type": "house"
+    },
+    {
+      "post_code": "2653",
+      "median": 540000,
+      "n": 52,
+      "yoy_pct": 71.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2847",
+      "median": 420000,
+      "n": 52,
+      "yoy_pct": -8.7,
+      "type": "house"
+    },
+    {
+      "post_code": "2159",
+      "median": 1850000,
+      "n": 51,
+      "yoy_pct": -7.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2328",
+      "median": 435000,
+      "n": 51,
+      "yoy_pct": 17.6,
+      "type": "house"
+    },
+    {
+      "post_code": "2473",
+      "median": 850000,
+      "n": 51,
+      "yoy_pct": -16.5,
+      "type": "house"
+    },
+    {
+      "post_code": "2632",
+      "median": 340000,
+      "n": 51,
+      "yoy_pct": -2.9,
+      "type": "house"
+    },
+    {
+      "post_code": "2108",
+      "median": 3400000,
+      "n": 50,
+      "yoy_pct": -23.4,
+      "type": "house"
+    },
+    {
+      "post_code": "2665",
+      "median": 250000,
+      "n": 50,
+      "yoy_pct": -37.5,
+      "type": "house"
+    }
+  ]
+}

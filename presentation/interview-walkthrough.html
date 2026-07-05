@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MarketLens — How I'd Talk Through It</title>
+<style>
+  :root{
+    --ground:#0f172a; --ink:#0f172a; --muted:#64748b;
+    --line:#e2e8f0; --bg:#f8fafc; --card:#ffffff;
+    --teal:#0d9488; --teal-dark:#0f766e; --teal-soft:#f0fdfa;
+    --amber:#d97706; --amber-soft:#fffbeb; --rose:#e11d48;
+    --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:900px;margin:0 auto;padding:0 24px}
+  .tnum{font-variant-numeric:tabular-nums}
+  code{background:#eef2f6;padding:1px 6px;border-radius:5px;font-size:.9em}
+
+  header.hero{background:linear-gradient(135deg,#0f172a 0%,#134e4a 100%);color:#fff;padding:52px 0 46px}
+  .brandrow{display:flex;align-items:center;gap:12px;margin-bottom:24px}
+  .logo{height:38px;width:38px;border-radius:9px;background:var(--teal);color:#062925;font-weight:800;
+    display:grid;place-items:center;font-size:20px}
+  .brandrow b{font-size:16px;font-weight:600}
+  .brandrow span{color:#94a3b8;font-size:12px;display:block;margin-top:-3px}
+  .kicker{color:#5eead4;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+  header.hero h1{font-size:34px;line-height:1.15;font-weight:800;letter-spacing:-.02em;margin:10px 0 14px;max-width:22ch}
+  header.hero p.lede{color:#cbd5e1;font-size:17px;max-width:60ch}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;font-weight:600;
+    font-size:14px;text-decoration:none;transition:.15s}
+  .btn-primary{background:var(--teal);color:#fff}.btn-primary:hover{background:#14b8a6}
+  .btn-ghost{background:rgba(255,255,255,.08);color:#e2e8f0;border:1px solid rgba(255,255,255,.18)}
+  .btn-ghost:hover{background:rgba(255,255,255,.15)}
+
+  main{padding:42px 0 60px}
+  section{margin-bottom:44px}
+  h2{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-dark);margin-bottom:6px}
+  h2 + .h2sub{font-size:23px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px}
+  .lead-note{color:var(--muted);font-size:15px;margin-bottom:20px;max-width:66ch}
+
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+  .purpose p{font-size:15.5px;color:#1e293b}.purpose p + p{margin-top:12px}
+  .purpose b{color:var(--ink)}
+
+  /* plain story steps */
+  .story{counter-reset:s}
+  .srow{display:flex;gap:16px;align-items:flex-start;padding:15px 0;border-bottom:1px solid var(--line)}
+  .srow:last-child{border-bottom:none}
+  .snum{height:30px;width:30px;border-radius:8px;background:var(--teal-soft);color:var(--teal-dark);
+    font-weight:800;display:grid;place-items:center;font-size:14px;flex-shrink:0}
+  .srow p{font-size:15.5px;color:#1e293b}.srow p b{color:var(--ink)}
+  .srow .term{color:var(--teal-dark);font-weight:600}
+
+  /* the beats */
+  .beats{display:grid;gap:12px}
+  .beat{display:grid;grid-template-columns:34px 1fr;gap:14px;align-items:start;
+    background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .beat .bn{height:34px;width:34px;border-radius:9px;background:var(--ground);color:#fff;font-weight:700;
+    display:grid;place-items:center;font-size:14px}
+  .beat .say{font-weight:700;font-size:15px}.beat .eg{font-size:14px;color:var(--muted);margin-top:2px}
+  .beat .eg b{color:var(--teal-dark);font-weight:600}
+  .beat.extra .bn{background:var(--teal)}
+
+  /* spoken answers (no screen) */
+  .spoken{display:grid;gap:16px}
+  .sp{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+  .sp-label{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+    color:#fff;background:var(--teal);padding:4px 10px;border-radius:20px;margin-bottom:10px}
+  .sp-q{font-weight:700;font-size:15.5px;margin-bottom:8px}
+  .sp-words{font-size:15.5px;color:#1e293b;line-height:1.7;border-left:3px solid var(--teal);
+    background:var(--teal-soft);padding:12px 16px;border-radius:0 10px 10px 0}
+  .sp-terms{font-size:13px;color:var(--muted);margin-top:10px}
+  .sp-terms b{color:var(--ink);font-weight:600}
+
+  /* glossary */
+  .gloss{display:grid;gap:0}
+  .gitem{padding:14px 0;border-bottom:1px solid var(--line)}
+  .gitem:last-child{border-bottom:none}
+  .g-term{font-weight:700;font-size:15px;color:var(--ink)}
+  .g-term .chip{font-size:11px;font-weight:700;color:var(--teal-dark);background:var(--teal-soft);
+    padding:2px 8px;border-radius:6px;margin-left:8px;text-transform:uppercase;letter-spacing:.04em}
+  .g-def{font-size:14.5px;color:#475569;margin-top:4px;max-width:78ch}
+  .g-learn{margin-top:11px;background:var(--amber-soft);border:1px solid #fde68a;border-radius:10px;padding:11px 15px}
+  .g-learn .lt{font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#b45309;margin-bottom:5px}
+  .g-learn p{font-size:14px;color:#5b4620;line-height:1.7;max-width:82ch}.g-learn p b{color:#7c4a03}
+  .g-learn p + p{margin-top:8px}
+
+  /* click path */
+  .clicks{display:grid;gap:10px}
+  .click{display:flex;gap:12px;align-items:baseline;font-size:15px}
+  .click .cn{color:var(--teal-dark);font-weight:800;font-size:13px;min-width:54px}
+  .click b{color:var(--ink)}
+
+  /* dialogue Q&A */
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:11px;overflow:hidden}
+  details[open]{border-color:#99f6e4;box-shadow:0 4px 16px -9px rgba(13,148,136,.3)}
+  summary{cursor:pointer;list-style:none;padding:15px 20px;display:flex;gap:12px;align-items:center}
+  summary::-webkit-details-marker{display:none}
+  summary .who{font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);
+    background:#f1f5f9;padding:3px 8px;border-radius:6px;flex-shrink:0}
+  summary .q{font-weight:650;font-size:15.5px}
+  summary .chev{margin-left:auto;color:var(--muted);transition:.2s;font-size:12px;flex-shrink:0}
+  details[open] summary .chev{transform:rotate(180deg)}
+  .say-block{padding:4px 20px 18px 20px}
+  .say-block .youtag{font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal-dark);margin-bottom:6px}
+  .say-block .words{font-size:15.5px;color:#1e293b;line-height:1.7;border-left:3px solid var(--teal);
+    background:var(--teal-soft);padding:12px 16px;border-radius:0 10px 10px 0}
+  .say-block .tip{font-size:13px;color:var(--muted);margin-top:9px}.say-block .tip b{color:var(--amber)}
+
+  /* siemens */
+  .bridge{background:linear-gradient(135deg,#0f172a,#134e4a);color:#e2e8f0;border:none}
+  .bridge h2{color:#5eead4}.bridge .h2sub{color:#fff}
+  .maprow{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center;margin:8px 0}
+  .mapbox{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:12px 14px;font-size:14px}
+  .mapbox .t{font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:#5eead4;font-weight:700;margin-bottom:3px}
+  .arrow{color:#5eead4;font-size:20px;text-align:center}
+  .pitch{background:rgba(94,234,212,.1);border-left:3px solid var(--teal);border-radius:0 10px 10px 0;
+    padding:12px 16px;margin-top:16px;font-size:15px;color:#d1fae5}.pitch b{color:#fff}
+
+  footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:12px;line-height:1.7}
+
+  @media(max-width:640px){
+    header.hero h1{font-size:27px}.h2sub{font-size:20px}
+    .maprow{grid-template-columns:1fr;gap:8px}.arrow{transform:rotate(90deg)}
+  }
+  @media print{
+    body{background:#fff}.cta,.btn{display:none}
+    header.hero,.bridge{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    details{break-inside:avoid} details:not([open]) .say-block{display:block!important}
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brandrow">
+      <div class="logo">M</div>
+      <div><b>MarketLens</b><span>NSW Property Market Intelligence</span></div>
+    </div>
+    <p class="kicker">How I'd talk through it</p>
+    <h1>My notes for explaining this — in plain words.</h1>
+    <p class="lede">What the project is for, the story of how I built it, and answers written the way I'd
+      actually say them — including how to explain it if I <em>can't</em> share my screen.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://marketlens-nsw.vercel.app" target="_blank">▶ Open the live product</a>
+      <a class="btn btn-ghost" href="#noshare">If I can't share my screen</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- PURPOSE -->
+  <section>
+    <h2>Start here</h2>
+    <div class="h2sub">What this project is for</div>
+    <div class="card purpose">
+      <p><b>The problem:</b> property pricing still runs on gut feel and one-off valuations — even though there's
+        a mountain of past sales data sitting there. It's just locked inside a file far too big to open, so nobody
+        actually uses it.</p>
+      <p><b>What I built:</b> MarketLens turns millions of past NSW sales into three practical things —
+        <b>a fair-price estimate</b> for any property, <b>a check on whether a given sale looks reasonable</b>,
+        and <b>a read on where prices are heading.</b> It's useful to a buyer, a lender, or an analyst.</p>
+      <p><b>Why it matters for me:</b> it's my proof that I can take raw, messy data all the way to a product
+        someone can click and use — not just a notebook. And it's the <b>same shape as Siemens' service problem</b>:
+        predict what's normal, flag what isn't, show the trend — just with machines instead of houses.</p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section>
+    <h2>The whole thing, simply</h2>
+    <div class="h2sub">How I built it, from the start</div>
+    <p class="lead-note">If someone says “tell me about your project,” this is the plain-English version — the
+      technical words are in teal so I remember to actually say them.</p>
+    <div class="card story">
+      <div class="srow"><div class="snum">1</div><p>This file consisted of about <b>4.85 million property sale records</b> — a single 607 MB file, far too big to even open in Excel.</p></div>
+      <div class="srow"><div class="snum">2</div><p>So first I <b>cleaned and pre-processed it</b> using a big-data tool called <span class="term">PySpark</span>. I standardised everything into one format — for example, property sizes came in different units (hectares, acres, square metres), so I converted them all to square metres. I handled the problems in two tiers: the <b>small, fixable ones I corrected by rule</b>; the <b>badly-broken rows</b> (columns shifted, unreadable dates) I ran through validation rules and only dropped what I couldn't recover — about 0.06% of the data.</p></div>
+      <div class="srow"><div class="snum">3</div><p>Then I built the prediction model — <span class="term">XGBoost</span>, a gradient-boosted tree model — that <b>guesses a fair price</b> for a property. The inputs (the <span class="term">parameters</span>) are: where it is (post code &amp; council), what type it is (house or unit), its land size, its zoning, and when it sold. I added <span class="term">L1 and L2 regularization</span> so it doesn't over-fit, and I explain it with <span class="term">SHAP</span>.</p></div>
+      <div class="srow"><div class="snum">4</div><p>After that, I reused the same model for <b>anomaly detection</b> — I compare each sale's real price to the model's predicted fair price, and <b>flag the ones that came in way above or way below</b> what it should be. And separately, I plotted the price <b>trend over time with a simple forecast</b>.</p></div>
+      <div class="srow"><div class="snum">5</div><p>Finally I <b>wrapped it all in a simple website</b> so anyone — not just a data person — can click around and see it, and I deployed it live.</p></div>
+    </div>
+  </section>
+
+  <!-- IF I CAN'T SHARE MY SCREEN -->
+  <section id="noshare">
+    <h2>If I can't share my screen</h2>
+    <div class="h2sub">The four questions, answered out loud</div>
+    <p class="lead-note">Even with no screen, I can still explain each piece clearly. These are my go-to answers —
+      the teal box is what I'd say, the grey line is the key terms to make sure I land.</p>
+    <div class="spoken">
+
+      <div class="sp">
+        <span class="sp-label">Predictive model</span>
+        <div class="sp-q">“What predictive model did you use, and how?”</div>
+        <div class="sp-words">“For the prediction I used <b>XGBoost</b> — a gradient-boosted tree model. I'm predicting the
+          sale price, but actually the <b>log</b> of the price, because property prices are really skewed and a few
+          mansions would otherwise dominate everything. It learns from the property's location, type, size, zoning
+          and sale date. I added <b>L1 and L2 regularization</b> — two settings that stop it from over-fitting, from
+          just memorising the training data — and I use <b>SHAP</b> to explain which factors pushed a given price up
+          or down. On sales it had never seen, it's usually within about <b>22%</b> of the real price.”</div>
+        <div class="sp-terms"><b>Key terms:</b> XGBoost · predict log-price · L1/L2 regularization · SHAP · ~22% error on unseen data</div>
+      </div>
+
+      <div class="sp">
+        <span class="sp-label">Forecasting</span>
+        <div class="sp-q">“What forecasting model did you use?”</div>
+        <div class="sp-words">“For the trend I deliberately kept it simple and honest. I took the <b>median price per
+          year</b> for each area, and fit a <b>straight-line (linear) projection</b> to show where it's heading over
+          the next couple of years. I didn't wrap it in a heavy time-series model on purpose — with this data, a clear
+          trend line I can explain is more trustworthy than a black box I can't.”</div>
+        <div class="sp-terms"><b>Key terms:</b> median-price-by-year · linear projection · “kept it explainable on purpose”</div>
+      </div>
+
+      <div class="sp">
+        <span class="sp-label">Anomaly detection</span>
+        <div class="sp-q">“How did you spot anomalies — and with what?”</div>
+        <div class="sp-words">“The anomaly detection <b>reuses the same price model</b> — one model, two jobs. For every
+          recent sale I compare what it actually sold for against the fair price the model predicts. The gap between
+          them is the <b>residual</b>. If that residual is more than about <b>three times bigger</b> than the model's
+          normal error, I flag it. That's how it caught things like a Darling Point home ‘sold’ for a fraction of its
+          value — really family transfers or data-entry errors — and turns them into a <b>shortlist a person can
+          review</b>, never an automatic decision.”</div>
+        <div class="sp-terms"><b>Key terms:</b> residual = actual − predicted · flag beyond ≈3× typical error · human-in-the-loop</div>
+      </div>
+
+      <div class="sp">
+        <span class="sp-label">Other models &amp; techniques</span>
+        <div class="sp-q">“Did you use any other models or techniques?”</div>
+        <div class="sp-words">“A few worth naming. I always test against a <b>baseline model</b> — a simple ‘local average’
+          predictor — so I can prove my XGBoost model actually beats the obvious. To feed location into the model I used
+          <b>target encoding</b>: I turned each post code into a single number — its historical median price — so the model
+          could treat location as a meaningful value instead of just a label. And I predicted the <b>log of the price</b>
+          rather than the raw price, because prices are so skewed — that keeps a few mansions from dominating the whole model.”</div>
+        <div class="sp-terms"><b>Key terms:</b> baseline model (local average) · target encoding (post code → its median price) · log transform (for skew)</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- GLOSSARY -->
+  <section>
+    <h2>What every screen means</h2>
+    <div class="h2sub">So I can explain the charts, not just show them</div>
+    <p class="lead-note">Two lines on each thing on the site — what it is and what it's telling you.</p>
+    <div class="card gloss">
+      <div class="gitem">
+        <div class="g-term">Model vs baseline</div>
+        <div class="g-def"><b>In the interview:</b> the <b>model</b> is my XGBoost predictor. The <b>baseline</b> is a lazy
+          comparison — for any property, just guess the average price for that area and type. Showing my model beats the
+          baseline proves it actually learned something, instead of just repeating the obvious.</div>
+        <div class="g-learn"><div class="lt">🔍 For my understanding</div>
+          <p>Imagine guessing house prices. The <b>lazy way</b> is to just say “houses in this suburb usually go for about
+            X.” That's the baseline. My model is the <b>smarter guesser</b> that also looks at the size, type, zoning and
+            year. The only way to know if my smarter guesser is actually smarter is to <b>race it against the lazy one</b>.
+            If it can't win that race, all my extra work was pointless. That's why every project needs a baseline — it's
+            the “am I better than the obvious?” test.</p></div>
+      </div>
+
+      <div class="gitem">
+        <div class="g-term">Temporal split <span class="chip">say “temporal”, not “time-based”</span></div>
+        <div class="g-def"><b>In the interview:</b> I trained on sales up to 2021 and tested on 2022 onwards. Splitting by
+          <b>time</b> instead of randomly means it's judged on genuinely unseen, <b>future</b> sales — so it can't cheat by
+          peeking at the answer.</div>
+        <div class="g-learn"><div class="lt">🔍 For my understanding</div>
+          <p>If I let the model study 2023 sales and then <b>also test it on 2023 sales</b>, of course it looks amazing —
+            it already saw the answers. That's cheating. So I show it only the <b>past</b> (up to 2021) and quiz it on the
+            <b>future</b> (2022+), which it's never seen. “Temporal” just means “by time.” It's like studying old exam
+            papers and then sitting a brand-new exam — the only fair way to know you actually learned, not memorised.</p></div>
+      </div>
+
+      <div class="gitem">
+        <div class="g-term">Predicted vs actual <span class="chip">scatter chart</span></div>
+        <div class="g-def"><b>In the interview:</b> each dot is one property — its <b>real price</b> along the bottom, my
+          <b>predicted price</b> up the side. The closer the dots hug the diagonal line, the better. It's tight in the middle
+          of the market and fans out for very expensive homes.</div>
+        <div class="g-learn"><div class="lt">🔍 For my understanding</div>
+          <p>Every dot is one house. I put the <b>real price</b> on the bottom and <b>my guess</b> on the side. If my guess
+            was perfect, the dot sits exactly on the diagonal line. Dots <b>above</b> the line = I guessed too high; dots
+            <b>below</b> = too low. So a good model looks like a tight cloud hugging that line. When the dots spray out
+            (like for $5M mansions), it means those were hard to guess — which makes sense, expensive homes are unique.</p></div>
+      </div>
+
+      <div class="gitem">
+        <div class="g-term">Error distribution <span class="chip">histogram</span></div>
+        <div class="g-def"><b>In the interview:</b> a count of how far off each prediction was, as a percentage. Most
+          predictions bunch up on the left (small error); the line marks the <b>median</b> — the typical miss. I use the
+          median rather than the average so a few wild outliers don't distort the story.</div>
+        <div class="g-learn"><div class="lt">🔍 For my understanding — the one you asked about</div>
+          <p><b>First, what's the “error”?</b> For each house, the error is how far my guess was from the truth, written as a
+            percentage. Example: I guessed $600K, it sold for $500K → I was <b>$100K = 20% off</b>. That's one error.</p>
+          <p><b>Now, why “distribution”?</b> Do that for all 40,000 test houses and you get 40,000 error numbers. A
+            “distribution” is just a way to <b>see all of them at once</b>: I stack them into bars (a histogram) — how many
+            houses had a tiny error, how many a small one, how many were way off. It's called an <b>error distribution</b>
+            because it literally shows how the errors are <b>spread out</b>. Most of my bars sit on the left (small errors)
+            = good.</p>
+          <p><b>Why median, not average?</b> A handful of crazy-wrong guesses (like that $360K Darling Point “mansion”) would
+            drag the <b>average</b> up and make the model look worse than it usually is. The <b>median</b> is the middle
+            house — half are better, half are worse — so it tells me what a <b>typical</b> miss looks like, ignoring the few
+            freaks. That's why I always report the median.</p></div>
+      </div>
+
+      <div class="gitem">
+        <div class="g-term">What drives the prediction <span class="chip">SHAP</span></div>
+        <div class="g-def"><b>In the interview:</b> <b>SHAP</b> breaks each prediction into how much every factor pushed the
+          price up or down, averaged across all sales to rank what matters most. Here, <b>sale year and location</b> move the
+          price most, then land size. It's how I answer “<em>why</em> did the model say that?”.</div>
+        <div class="g-learn"><div class="lt">🔍 For my understanding</div>
+          <p>The model is a bit of a <b>black box</b> — it hands you a number but doesn't say why. SHAP is like asking it
+            “okay, break down this price for me.” For one house it might say: <b>the location added $400K, the land size
+            added $150K, the year it sold added $200K.</b> Do that for thousands of houses and average it, and you learn
+            which things matter most overall. It's how I turn “the computer said so” into “here's exactly why.”</p></div>
+      </div>
+
+      <div class="gitem">
+        <div class="g-term">Error by price band · median % error <span class="chip">bar chart</span></div>
+        <div class="g-def"><b>In the interview:</b> <b>median % error</b> = the typical miss, as a percentage of the price.
+          Broken down by price band, it shows the model is most accurate for mid-market homes (<b>$500K–$1M, ~17%</b>) and
+          least accurate at the very cheap and very expensive ends.</div>
+        <div class="g-learn"><div class="lt">🔍 For my understanding</div>
+          <p>I split the houses into price buckets — cheap, mid, expensive — and check my typical error in <b>each bucket
+            separately</b>. Turns out I'm best in the middle ($500K–$1M) and worse at both extremes. <b>Why?</b> Cheap places
+            and mega-mansions are more unusual and <b>rare</b>, so the model has fewer examples to learn from. It's like
+            being good at pricing a normal coffee but bad at pricing a rare antique — there just aren't enough antiques
+            around to learn the pattern.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRUCTURE -->
+  <section>
+    <h2>The structure to lean on</h2>
+    <div class="h2sub">However they ask it, walk these 6 beats</div>
+    <p class="lead-note">Almost every technical question is really “walk me through it.” Go through these in order
+      and I never freeze — the bold is the sentence I start with, the grey is how it fills in for this project.</p>
+    <div class="beats">
+      <div class="beat"><div class="bn">1</div><div><div class="say">“I started with the data…”</div>
+        <div class="eg"><b>Here:</b> a file of about 4.85 million property sale records (607 MB).</div></div></div>
+      <div class="beat"><div class="bn">2</div><div><div class="say">“I cleaned and pre-processed it…”</div>
+        <div class="eg"><b>Here:</b> standardised units in PySpark; fixed small issues by rule, dropped only unrecoverable rows (0.06%).</div></div></div>
+      <div class="beat"><div class="bn">3</div><div><div class="say">“Then I picked a model, because…”</div>
+        <div class="eg"><b>Here:</b> XGBoost — great on spreadsheet-style data, and I can explain it with SHAP.</div></div></div>
+      <div class="beat"><div class="bn">4</div><div><div class="say">“Here's how well it did…”</div>
+        <div class="eg"><b>Here:</b> within ~22% of the real price on unseen sales (a temporal split).</div></div></div>
+      <div class="beat"><div class="bn">5</div><div><div class="say">“I checked it against a simple baseline…”</div>
+        <div class="eg"><b>Here:</b> a lazy “local average” guess — my model roughly halved its error.</div></div></div>
+      <div class="beat"><div class="bn">6</div><div><div class="say">“And that led me to my next move…”</div>
+        <div class="eg"><b>Here:</b> reuse the model for anomaly detection, and add a trend forecast.</div></div></div>
+      <div class="beat extra"><div class="bn">+</div><div><div class="say">If they dig in — the extras</div>
+        <div class="eg">the <b>website + how it's served</b>, and <b>how it scales</b> to bigger data on the cloud.</div></div></div>
+    </div>
+  </section>
+
+  <!-- WHAT TO CLICK -->
+  <section>
+    <h2>If I DO get to share my screen</h2>
+    <div class="h2sub">The order to click — 3 minutes</div>
+    <p class="lead-note">Show the product first, talk about how it's built second.</p>
+    <div class="card clicks">
+      <div class="click"><span class="cn">Start</span><span><b>Command Center</b> — “Here's the whole market at a glance. Every number comes from those 4.85 million sales.” Search a post code so they see it's real.</span></div>
+      <div class="click"><span class="cn">Then</span><span><b>Model &amp; Method</b> — the honest part: how well it predicts, and the simple baseline it beats. This is where I defend it.</span></div>
+      <div class="click"><span class="cn">Then</span><span><b>Mispricing</b> — the fun one. “These sales look wrong.” Point at the Darling Point one.</span></div>
+      <div class="click"><span class="cn">End</span><span><b>Trends</b> — “And here's where prices are heading.”</span></div>
+    </div>
+  </section>
+
+  <!-- CONVERSATION -->
+  <section>
+    <h2>The conversation</h2>
+    <div class="h2sub">Questions they'll ask, in my own words</div>
+    <p class="lead-note">Written the way I'd actually say them. The teal box is what I'd say; the small note is the
+      one thing to land.</p>
+    <div class="qa">
+      <details open>
+        <summary><span class="who">They ask</span><span class="q">So, walk me through what you built.</span><span class="chev">▼</span></summary>
+        <div class="say-block"><div class="youtag">I'd say</div>
+          <div class="words">“Sure. This file consisted of about 4.85 million property sale records — too big to just open,
+            so first I cleaned and pre-processed it with a big-data tool called PySpark. Then I built an XGBoost model
+            that guesses a fair price for a property from where it is, its type, size, zoning and when it sold. It's
+            usually within about 22% on sales it's never seen, and I always check it against a lazy baseline that just
+            uses the local average — mine beats that comfortably. Then I reused the model to flag sales that look wrong,
+            and showed the price trend. Finally I put it all on a website and deployed it live.”</div>
+          <div class="tip"><b>Land this:</b> that's the whole 6-beat structure in one breath — data, clean-up, model, how it did, baseline, next move.</div>
+        </div>
+      </details>
+
+      <details>
+        <summary><span class="who">They ask</span><span class="q">How do you know the model isn't just cheating — memorising the answers?</span><span class="chev">▼</span></summary>
+        <div class="say-block"><div class="youtag">I'd say</div>
+          <div class="words">“I used a <b>temporal split</b> — the model only learns from sales up to 2021, and I test it on
+            2022 and 2023, which it's never seen. That's how it'd work in real life: you only ever know the past. If I'd
+            just shuffled everything randomly, it could accidentally learn from the future and look better than it really
+            is. I also added L1 and L2 regularization so it doesn't over-fit the training years.”</div>
+          <div class="tip"><b>Land this:</b> “temporal split, not random” + “regularization to avoid over-fitting.”</div>
+        </div>
+      </details>
+
+      <details>
+        <summary><span class="who">They ask</span><span class="q">Why XGBoost, and not something fancy like deep learning?</span><span class="chev">▼</span></summary>
+        <div class="say-block"><div class="youtag">I'd say</div>
+          <div class="words">“I used XGBoost. Simplest way to put it — my data is basically a spreadsheet, rows and columns,
+            and gradient-boosted trees like XGBoost are the best-in-class for that kind of data. It also handles gaps
+            nicely, like apartments that have no land size, and I can explain it clearly with SHAP. Deep learning would've
+            been overkill here and much harder to explain — and being explainable mattered more to me, especially for a
+            service team that has to trust it.”</div>
+          <div class="tip"><b>Land this:</b> “best for spreadsheet-style data + I can explain it with SHAP.”</div>
+        </div>
+      </details>
+
+      <details>
+        <summary><span class="who">They ask</span><span class="q">Couldn't you have just used Excel or pandas? Why a big-data tool?</span><span class="chev">▼</span></summary>
+        <div class="say-block"><div class="youtag">I'd say</div>
+          <div class="words">“For this exact size, maybe — but that's not the point. I built it the way you'd build it for
+            real, where the data's far bigger. PySpark splits the work into chunks so it can chew through huge files, and
+            the same code would run on a proper cloud cluster without me changing a thing. I cleaned everything at that
+            scale, then trained the model on a representative slice — that's the normal way you work with big data.”</div>
+          <div class="tip"><b>Land this:</b> “same code runs on the cloud unchanged” — that maps to their Databricks stack.</div>
+        </div>
+      </details>
+
+      <details>
+        <summary><span class="who">They ask</span><span class="q">Are you using Kafka, or any streaming, anywhere in this?</span><span class="chev">▼</span></summary>
+        <div class="say-block"><div class="youtag">I'd say</div>
+          <div class="words">“No — and that was a deliberate call. This project is <em>batch</em>: the data is a fixed file of
+            past sales, so I read the whole thing in one go with Spark. Kafka is for when data is arriving
+            <em>continuously</em> — a live feed. If new sales were streaming in every minute — or in your world, machines
+            sending readings every few seconds — that's exactly where Kafka fits: it's the pipe that carries those live
+            events in, and Spark reads off it in small batches. So I know where it belongs; I just didn't force it onto a
+            static file, because that would've been over-engineering.”</div>
+          <div class="tip"><b>Land this:</b> knowing when <b>not</b> to use a tool is as senior as knowing how — batch vs streaming.</div>
+        </div>
+      </details>
+
+      <details>
+        <summary><span class="who">They ask</span><span class="q">22% error — is that actually any good?</span><span class="chev">▼</span></summary>
+        <div class="say-block"><div class="youtag">I'd say</div>
+          <div class="words">“For what it knows, yes. It only sees location, type, size and date — not the number of bedrooms,
+            the condition, or the view. A proper valuation tool that has all that gets to about 10%. Honestly, if my number
+            had come out near-perfect, I'd have been suspicious — that usually means the model saw the answer by mistake.
+            So 22% is the believable, honest range.”</div>
+          <div class="tip"><b>Land this:</b> being <b>too</b> accurate is a red flag — saying that shows maturity.</div>
+        </div>
+      </details>
+
+      <details>
+        <summary><span class="who">They ask</span><span class="q">What's SHAP, in one sentence?</span><span class="chev">▼</span></summary>
+        <div class="say-block"><div class="youtag">I'd say</div>
+          <div class="words">“SHAP is how I explain a prediction — it breaks a single price down into how much each factor pushed
+            it up or down. So instead of just saying ‘the model thinks this house is worth 1.2 million,’ I can say ‘its
+            location added a lot, its land size added a bit, and the year it sold added the rest.’ It turns the model from a
+            black box into something I can actually justify to a person.”</div>
+          <div class="tip"><b>Land this:</b> SHAP = the “why” behind a prediction. (It explains the model; the <em>regularization</em> is what prevents over-fitting — keep those two separate.)</div>
+        </div>
+      </details>
+
+      <details>
+        <summary><span class="who">They ask</span><span class="q">You keep saying baseline — what is it, and why bother?</span><span class="chev">▼</span></summary>
+        <div class="say-block"><div class="youtag">I'd say</div>
+          <div class="words">“The baseline is the lazy version of my model — for any property, just guess the average price for
+            that area and type. It's my sanity check. If my proper model can't beat ‘just use the average,’ then it's not
+            really worth anything. Mine cut the error roughly in half, so I know it's actually learning something real.”</div>
+          <div class="tip"><b>Land this:</b> always compare to a dumb baseline — it's how you prove the model earned its keep.</div>
+        </div>
+      </details>
+
+      <details>
+        <summary><span class="who">They ask</span><span class="q">What was the hardest part, or something that surprised you?</span><span class="chev">▼</span></summary>
+        <div class="say-block"><div class="youtag">I'd say</div>
+          <div class="words">“A sneaky data problem. Almost a third of the rows had no land size, and I nearly deleted them all.
+            Then it clicked — those are apartments, and apartments don't have land. So instead of throwing away a third of
+            the market, I changed how I checked for bad rows and kept 99.7% of the data. It taught me that ‘bad data’ is
+            often just something about the real world you haven't understood yet.”</div>
+          <div class="tip"><b>Land this:</b> your best story — it shows curiosity and domain thinking, not just coding.</div>
+        </div>
+      </details>
+
+      <details>
+        <summary><span class="who">They ask</span><span class="q">If this were live at a company, how would you keep it working?</span><span class="chev">▼</span></summary>
+        <div class="say-block"><div class="youtag">I'd say</div>
+          <div class="words">“I'd re-run the cleaning and re-train it on a schedule as new sales come in, and keep an eye on
+            whether the error starts creeping up — especially in particular areas. The flagging stays human-in-the-loop:
+            it suggests, a person decides. And I'd keep a record of those decisions so the flags get smarter over time.”</div>
+          <div class="tip"><b>Land this:</b> “retrain on a schedule + watch for drift” — that's the monitoring word they want.</div>
+        </div>
+      </details>
+
+      <details>
+        <summary><span class="who">They ask</span><span class="q">Explain it to someone who isn't technical at all.</span><span class="chev">▼</span></summary>
+        <div class="say-block"><div class="youtag">I'd say</div>
+          <div class="words">“It takes millions of messy property sales and turns them into three simple things — what a place is
+            probably worth, which sales look suspicious, and where prices are heading — all on one screen you can click.”</div>
+          <div class="tip"><b>Land this:</b> keep it to one sentence — it's your CXO / elevator answer.</div>
+        </div>
+      </details>
+
+      <details>
+        <summary><span class="who">They ask</span><span class="q">What is overfitting — and how did you stop it?</span><span class="chev">▼</span></summary>
+        <div class="say-block"><div class="youtag">I'd say</div>
+          <div class="words">“Overfitting is when a model <em>memorises</em> the training data instead of learning the real
+            pattern — so it looks brilliant on data it's seen and falls apart on anything new. I kept it in check three ways:
+            I added <b>L1 and L2 regularization</b>, which gently penalise the model for getting too complicated; I used a
+            <b>temporal split</b> so I'm always testing on unseen future sales; and I trained on a lot of data. The proof it
+            worked is that the error on unseen sales is close to the error on training sales — no nasty gap.”</div>
+          <div class="tip"><b>For me:</b> overfitting = memorising, not learning. It's like a student who memorises the answer key but can't do a new question.</div>
+        </div>
+      </details>
+
+      <details>
+        <summary><span class="who">They ask</span><span class="q">How did you turn something like a post code into something the model could use?</span><span class="chev">▼</span></summary>
+        <div class="say-block"><div class="youtag">I'd say</div>
+          <div class="words">“A model can't do much with a raw label like ‘post code 2027’ — it's just a name, not a number.
+            So I used <b>target encoding</b>: I replaced each post code with a meaningful number — the historical median price
+            of properties there. So a pricey suburb becomes a high number, a cheaper one a low number, and the model can
+            actually use location as a signal. I calculated those medians <b>only from the training data</b>, so I'm not
+            leaking any answers.”</div>
+          <div class="tip"><b>For me:</b> target encoding = swap a category (a name) for a useful number that summarises it.</div>
+        </div>
+      </details>
+
+      <details>
+        <summary><span class="who">They ask</span><span class="q">Why did you predict the log of the price, not the price itself?</span><span class="chev">▼</span></summary>
+        <div class="say-block"><div class="youtag">I'd say</div>
+          <div class="words">“Property prices are really <b>skewed</b> — most homes are a few hundred thousand, but a handful are
+            worth tens of millions. If I predict the raw price, those few giants dominate everything and the model obsesses
+            over them. Taking the <b>log</b> squashes that long tail so every home counts more fairly, and the model does a
+            better job across the whole market. I just convert the answer back to dollars at the end.”</div>
+          <div class="tip"><b>For me:</b> “log” pulls in the extreme values so a few giants don't bully the model. Skewed data → log it.</div>
+        </div>
+      </details>
+
+      <details>
+        <summary><span class="who">They ask</span><span class="q">How would you make it more accurate if you had more time?</span><span class="chev">▼</span></summary>
+        <div class="say-block"><div class="youtag">I'd say</div>
+          <div class="words">“The biggest win would be <b>more features</b> — right now it doesn't know the number of bedrooms or
+            bathrooms, the condition, or the view, and those matter a lot for price. I'd also use <b>finer location</b> — real
+            latitude/longitude, distance to the city, transport and schools — instead of just post codes. And I'd tune the
+            model's settings more carefully with proper <b>cross-validation</b>. That's realistically how you'd get from ~22%
+            error down towards the ~10% a full valuation tool achieves.”</div>
+          <div class="tip"><b>For me:</b> the honest answer to “how to improve” is almost always <b>better features first</b>, fancier model second.</div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- SIEMENS BRIDGE -->
+  <section>
+    <div class="card bridge">
+      <h2>The same idea, at Siemens</h2>
+      <div class="h2sub">A small, explainable use case I can offer them</div>
+      <p style="color:#cbd5e1;margin-bottom:18px;font-size:15px">“Here's the thing — what I built for property is the
+        exact same shape as your service problem. Just swap the subject.” Imagine a fleet of MRI scanners sending back
+        daily readings — temperature, helium levels, error counts. Same three moves:</p>
+      <div class="maprow">
+        <div class="mapbox"><div class="t">In MarketLens</div>Predict a property's <b>fair price</b>.</div>
+        <div class="arrow">→</div>
+        <div class="mapbox"><div class="t">At Siemens</div>Predict what a machine's readings <b>should look like when it's healthy</b>.</div>
+      </div>
+      <div class="maprow">
+        <div class="mapbox"><div class="t">In MarketLens</div>Flag sales that are <b>way off</b> the fair price.</div>
+        <div class="arrow">→</div>
+        <div class="mapbox"><div class="t">At Siemens</div>Flag a scanner whose real readings <b>drift far from healthy</b> — before it breaks.</div>
+      </div>
+      <div class="maprow">
+        <div class="mapbox"><div class="t">In MarketLens</div>Give a ranked <b>worklist</b> of sales to review.</div>
+        <div class="arrow">→</div>
+        <div class="mapbox"><div class="t">At Siemens</div>Give the service team the <b>top 5 machines to check this week</b>, with a plain reason.</div>
+      </div>
+      <div class="pitch">“And where I think it could really help — a lot of service is <b>reactive</b> today: you fix it
+        after it breaks. This flips it to ‘go inspect these 5 at-risk machines before the weekend.’ And because every flag
+        comes with a plain reason — like <b>‘its helium is dropping faster than similar machines’</b> — the engineers
+        actually trust it, instead of ignoring another alert.”</div>
+    </div>
+  </section>
+
+  <!-- ETL KNOW COLD -->
+  <section>
+    <h2>One thing worth knowing cold</h2>
+    <div class="h2sub">What “big-data ETL” actually means</div>
+    <div class="card">
+      <p style="font-size:15.5px;color:#1e293b"><b>ETL</b> stands for <b>Extract, Transform, Load</b> — three plain
+        steps: <b>get</b> the data, <b>clean and reshape</b> it, and <b>save</b> it somewhere usable. My file was 607 MB
+        with nearly 5 million rows, too big for normal tools to be comfortable, so I used PySpark — it's built to handle
+        huge data by splitting the job into chunks.</p>
+      <p style="font-size:15.5px;color:#1e293b;margin-top:12px"><b>The extra fact to drop if they nod along:</b> I saved
+        the cleaned data as <b>Parquet</b> — a format that stores data by <em>column</em> instead of by row. So if you only
+        need 2 columns out of 20, it reads just those 2. That's a big part of why big-data systems are fast — and it's
+        exactly the format their Azure / Databricks setup uses too.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    MarketLens is an independent portfolio project. Data is the Monash FIT5202 NSW property dataset (a remix of
+    real-world data with synthetic personal fields). The model — XGBoost with L1/L2 regularization, explained with SHAP —
+    is a simple, honest baseline, not a production valuation engine. Mispricing flags are a human-in-the-loop worklist,
+    never an automatic decision. &nbsp;·&nbsp; Live: marketlens-nsw.vercel.app
+  </div>
+</footer>
+
+</body>
+</html>

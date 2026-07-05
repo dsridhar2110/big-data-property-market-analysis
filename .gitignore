@@ -43,3 +43,15 @@ derby.log
 # Large dataset — host elsewhere (e.g. Google Drive, OneDrive, Moodle)
 # Download and place nsw_property_price.csv in dataset/ before running
 dataset/nsw_property_price.csv
+
+# --- MarketLens (added for the productionized build) ---
+engine/.venv/
+engine/data/
+web/node_modules/
+web/.next/
+web/out/
+__pycache__/
+spark-warehouse/
+metastore_db/
+derby.log
+web/.vercel/

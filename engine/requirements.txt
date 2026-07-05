@@ -1,0 +1,9 @@
+# Fleet Pulse — property market engine (Python 3.13)
+pyspark==4.0.0        # big-data ETL + Spark SQL (the JD's "PySparc" skill)
+pandas>=2.2           # small-data handoff, model input frames
+numpy>=1.26
+scikit-learn>=1.5     # baseline + metrics
+xgboost>=2.0          # fair-price model: gradient-boosted trees, L1/L2 reg, TreeSHAP
+matplotlib>=3.9       # money-shot evaluation charts
+pyarrow>=17           # Parquet read/write
+duckdb>=1.1           # fast analytical SQL over Parquet (serving stand-in)

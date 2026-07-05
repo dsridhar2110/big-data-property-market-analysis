@@ -1,0 +1,3011 @@
+{
+  "scored_from_year": 2022,
+  "n_scored": 323332,
+  "flag_pct": 75.0,
+  "n_flagged": 36981,
+  "pct_flagged": 11.4,
+  "overpriced": [
+    {
+      "property_id": 2845407,
+      "address": "WONBOBBIE RD, TENANDRA",
+      "post_code": "2824",
+      "property_type": "house",
+      "date": "2023-07-20",
+      "actual": 20000000,
+      "predicted": 380634,
+      "residual_pct": 5154.4
+    },
+    {
+      "property_id": 4532905,
+      "address": "6011 KOSCIUSZKO RD, EAST JINDABYNE",
+      "post_code": "2627",
+      "property_type": "house",
+      "date": "2023-03-02",
+      "actual": 15400000,
+      "predicted": 347489,
+      "residual_pct": 4331.8
+    },
+    {
+      "property_id": 4525137,
+      "address": "KOSCIUSZKO RD, JINDABYNE",
+      "post_code": "2627",
+      "property_type": "house",
+      "date": "2023-03-02",
+      "actual": 15400000,
+      "predicted": 348854,
+      "residual_pct": 4314.4
+    },
+    {
+      "property_id": 4525137,
+      "address": "KOSCIUSZKO RD, JINDABYNE",
+      "post_code": "2627",
+      "property_type": "house",
+      "date": "2023-03-02",
+      "actual": 15400000,
+      "predicted": 348854,
+      "residual_pct": 4314.4
+    },
+    {
+      "property_id": 3690906,
+      "address": "NORTH STAR RD, WARIALDA",
+      "post_code": "2402",
+      "property_type": "house",
+      "date": "2023-09-29",
+      "actual": 15500000,
+      "predicted": 363673,
+      "residual_pct": 4162.1
+    },
+    {
+      "property_id": 2663220,
+      "address": "KOSCIUSZKO RD, JINDABYNE",
+      "post_code": "2627",
+      "property_type": "house",
+      "date": "2023-03-02",
+      "actual": 15400000,
+      "predicted": 429047,
+      "residual_pct": 3489.4
+    },
+    {
+      "property_id": 4496408,
+      "address": "ENVIRONA DR, ENVIRONA",
+      "post_code": "2620",
+      "property_type": "house",
+      "date": "2023-04-05",
+      "actual": 19287400,
+      "predicted": 543910,
+      "residual_pct": 3446.1
+    },
+    {
+      "property_id": 3803865,
+      "address": "17 PRINCE ST, GRAFTON",
+      "post_code": "2460",
+      "property_type": "house",
+      "date": "2023-05-19",
+      "actual": 9600000,
+      "predicted": 274415,
+      "residual_pct": 3398.4
+    },
+    {
+      "property_id": 2663184,
+      "address": "ALPINE WAY, JINDABYNE",
+      "post_code": "2627",
+      "property_type": "house",
+      "date": "2023-03-02",
+      "actual": 15400000,
+      "predicted": 489038,
+      "residual_pct": 3049.0
+    },
+    {
+      "property_id": 4395676,
+      "address": "2609/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15477000,
+      "predicted": 499039,
+      "residual_pct": 3001.4
+    },
+    {
+      "property_id": 4395676,
+      "address": "2809/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15477000,
+      "predicted": 499039,
+      "residual_pct": 3001.4
+    },
+    {
+      "property_id": 4395676,
+      "address": "2009/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15323500,
+      "predicted": 499039,
+      "residual_pct": 2970.6
+    },
+    {
+      "property_id": 4395676,
+      "address": "2209/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15323500,
+      "predicted": 499039,
+      "residual_pct": 2970.6
+    },
+    {
+      "property_id": 4395676,
+      "address": "2409/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15323500,
+      "predicted": 499039,
+      "residual_pct": 2970.6
+    },
+    {
+      "property_id": 3711793,
+      "address": "2451 LACHLAN RIVER RD, HILLSTON",
+      "post_code": "2675",
+      "property_type": "house",
+      "date": "2023-07-25",
+      "actual": 18024000,
+      "predicted": 589468,
+      "residual_pct": 2957.7
+    },
+    {
+      "property_id": 4395676,
+      "address": "3009/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 14648000,
+      "predicted": 499039,
+      "residual_pct": 2835.2
+    },
+    {
+      "property_id": 4485638,
+      "address": "21 THROUGH ST, SOUTH GRAFTON",
+      "post_code": "2460",
+      "property_type": "house",
+      "date": "2023-09-29",
+      "actual": 6325000,
+      "predicted": 222604,
+      "residual_pct": 2741.4
+    },
+    {
+      "property_id": 2663209,
+      "address": "ALPINE WAY, CRACKENBACK",
+      "post_code": "2627",
+      "property_type": "house",
+      "date": "2023-03-02",
+      "actual": 15400000,
+      "predicted": 546052,
+      "residual_pct": 2720.2
+    },
+    {
+      "property_id": 4359759,
+      "address": "SUTTON RD, GUNDAROO",
+      "post_code": "2620",
+      "property_type": "house",
+      "date": "2022-05-27",
+      "actual": 15000000,
+      "predicted": 583346,
+      "residual_pct": 2471.4
+    },
+    {
+      "property_id": 4403430,
+      "address": "59 MCKENZIE CRES, GOULBURN",
+      "post_code": "2580",
+      "property_type": "house",
+      "date": "2022-12-15",
+      "actual": 3600000,
+      "predicted": 140381,
+      "residual_pct": 2464.5
+    },
+    {
+      "property_id": 4395676,
+      "address": "3704/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 16199500,
+      "predicted": 637423,
+      "residual_pct": 2441.4
+    },
+    {
+      "property_id": 4395676,
+      "address": "1304/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 16199500,
+      "predicted": 637423,
+      "residual_pct": 2441.4
+    },
+    {
+      "property_id": 4395676,
+      "address": "3707/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 16199500,
+      "predicted": 637423,
+      "residual_pct": 2441.4
+    },
+    {
+      "property_id": 4395676,
+      "address": "2708/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15477000,
+      "predicted": 610886,
+      "residual_pct": 2433.5
+    },
+    {
+      "property_id": 4395676,
+      "address": "2710/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15477000,
+      "predicted": 610886,
+      "residual_pct": 2433.5
+    },
+    {
+      "property_id": 4395676,
+      "address": "2810/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15477000,
+      "predicted": 610886,
+      "residual_pct": 2433.5
+    },
+    {
+      "property_id": 4124909,
+      "address": "12169 NEWELL HWY, NARRABRI",
+      "post_code": "2390",
+      "property_type": "house",
+      "date": "2022-09-09",
+      "actual": 3186600,
+      "predicted": 128187,
+      "residual_pct": 2385.9
+    },
+    {
+      "property_id": 4395676,
+      "address": "4306/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 16199500,
+      "predicted": 658835,
+      "residual_pct": 2358.8
+    },
+    {
+      "property_id": 4395676,
+      "address": "1202/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 16199500,
+      "predicted": 658835,
+      "residual_pct": 2358.8
+    },
+    {
+      "property_id": 4395676,
+      "address": "3806/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 16199500,
+      "predicted": 658835,
+      "residual_pct": 2358.8
+    },
+    {
+      "property_id": 4395676,
+      "address": "1302/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 16199500,
+      "predicted": 658835,
+      "residual_pct": 2358.8
+    },
+    {
+      "property_id": 4395676,
+      "address": "4206/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 16199500,
+      "predicted": 658835,
+      "residual_pct": 2358.8
+    },
+    {
+      "property_id": 4395676,
+      "address": "4406/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 16199500,
+      "predicted": 658835,
+      "residual_pct": 2358.8
+    },
+    {
+      "property_id": 4395676,
+      "address": "3810/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 16199500,
+      "predicted": 658835,
+      "residual_pct": 2358.8
+    },
+    {
+      "property_id": 4395676,
+      "address": "4506/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 16199500,
+      "predicted": 658835,
+      "residual_pct": 2358.8
+    },
+    {
+      "property_id": 4395676,
+      "address": "1102/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 16199500,
+      "predicted": 658835,
+      "residual_pct": 2358.8
+    },
+    {
+      "property_id": 4395676,
+      "address": "1002/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 16199500,
+      "predicted": 658835,
+      "residual_pct": 2358.8
+    },
+    {
+      "property_id": 4395676,
+      "address": "902/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 16199500,
+      "predicted": 658835,
+      "residual_pct": 2358.8
+    },
+    {
+      "property_id": 4395676,
+      "address": "4106/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 16199500,
+      "predicted": 658835,
+      "residual_pct": 2358.8
+    },
+    {
+      "property_id": 4241560,
+      "address": "282 BOOROWA ST, YOUNG",
+      "post_code": "2594",
+      "property_type": "house",
+      "date": "2023-10-05",
+      "actual": 10500000,
+      "predicted": 427810,
+      "residual_pct": 2354.4
+    },
+    {
+      "property_id": 4395676,
+      "address": "2604/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15477000,
+      "predicted": 637423,
+      "residual_pct": 2328.1
+    },
+    {
+      "property_id": 4395676,
+      "address": "2804/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15477000,
+      "predicted": 637423,
+      "residual_pct": 2328.1
+    },
+    {
+      "property_id": 4395676,
+      "address": "2704/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15477000,
+      "predicted": 637423,
+      "residual_pct": 2328.1
+    },
+    {
+      "property_id": 4395676,
+      "address": "3507/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15323500,
+      "predicted": 637423,
+      "residual_pct": 2304.0
+    },
+    {
+      "property_id": 4395676,
+      "address": "3504/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15323500,
+      "predicted": 637423,
+      "residual_pct": 2304.0
+    },
+    {
+      "property_id": 4395676,
+      "address": "3407/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15323500,
+      "predicted": 637423,
+      "residual_pct": 2304.0
+    },
+    {
+      "property_id": 4395676,
+      "address": "3607/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15323500,
+      "predicted": 637423,
+      "residual_pct": 2304.0
+    },
+    {
+      "property_id": 4395676,
+      "address": "3404/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15323500,
+      "predicted": 637423,
+      "residual_pct": 2304.0
+    },
+    {
+      "property_id": 4395676,
+      "address": "3008/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 14648000,
+      "predicted": 610886,
+      "residual_pct": 2297.8
+    },
+    {
+      "property_id": 4395676,
+      "address": "3010/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 14648000,
+      "predicted": 610886,
+      "residual_pct": 2297.8
+    },
+    {
+      "property_id": 4395676,
+      "address": "2908/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 14648000,
+      "predicted": 610886,
+      "residual_pct": 2297.8
+    },
+    {
+      "property_id": 4480271,
+      "address": "MOUNT MITCHELL RD RD, GLENCOE",
+      "post_code": "2365",
+      "property_type": "house",
+      "date": "2023-03-24",
+      "actual": 5452875,
+      "predicted": 228920,
+      "residual_pct": 2282.0
+    },
+    {
+      "property_id": 2683750,
+      "address": "1023 WONBOBBIE RD, PIGEONBAH",
+      "post_code": "2824",
+      "property_type": "house",
+      "date": "2023-07-20",
+      "actual": 20000000,
+      "predicted": 843811,
+      "residual_pct": 2270.2
+    },
+    {
+      "property_id": 561112,
+      "address": "5 KOOBA ST, RAND",
+      "post_code": "2642",
+      "property_type": "house",
+      "date": "2023-03-28",
+      "actual": 5150000,
+      "predicted": 218044,
+      "residual_pct": 2261.9
+    },
+    {
+      "property_id": 561113,
+      "address": "3 KOOBA ST, RAND",
+      "post_code": "2642",
+      "property_type": "house",
+      "date": "2023-03-28",
+      "actual": 5150000,
+      "predicted": 218044,
+      "residual_pct": 2261.9
+    },
+    {
+      "property_id": 561112,
+      "address": "5 KOOBA ST, RAND",
+      "post_code": "2642",
+      "property_type": "house",
+      "date": "2023-03-28",
+      "actual": 5150000,
+      "predicted": 218044,
+      "residual_pct": 2261.9
+    },
+    {
+      "property_id": 4395676,
+      "address": "2506/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15477000,
+      "predicted": 658835,
+      "residual_pct": 2249.1
+    },
+    {
+      "property_id": 4395676,
+      "address": "2502/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15477000,
+      "predicted": 658835,
+      "residual_pct": 2249.1
+    },
+    {
+      "property_id": 4395676,
+      "address": "2702/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15477000,
+      "predicted": 658835,
+      "residual_pct": 2249.1
+    },
+    {
+      "property_id": 4395676,
+      "address": "2602/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15477000,
+      "predicted": 658835,
+      "residual_pct": 2249.1
+    },
+    {
+      "property_id": 4395676,
+      "address": "2802/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15477000,
+      "predicted": 658835,
+      "residual_pct": 2249.1
+    },
+    {
+      "property_id": 4395676,
+      "address": "2606/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15477000,
+      "predicted": 658835,
+      "residual_pct": 2249.1
+    },
+    {
+      "property_id": 4395676,
+      "address": "2906/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15477000,
+      "predicted": 658835,
+      "residual_pct": 2249.1
+    },
+    {
+      "property_id": 4395676,
+      "address": "2902/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15477000,
+      "predicted": 658835,
+      "residual_pct": 2249.1
+    },
+    {
+      "property_id": 4395676,
+      "address": "2806/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15477000,
+      "predicted": 658835,
+      "residual_pct": 2249.1
+    },
+    {
+      "property_id": 4395676,
+      "address": "2706/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15477000,
+      "predicted": 658835,
+      "residual_pct": 2249.1
+    },
+    {
+      "property_id": 4395676,
+      "address": "3801/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 16199500,
+      "predicted": 692070,
+      "residual_pct": 2240.7
+    },
+    {
+      "property_id": 4395676,
+      "address": "2406/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15323500,
+      "predicted": 658835,
+      "residual_pct": 2225.8
+    },
+    {
+      "property_id": 4395676,
+      "address": "3310/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15323500,
+      "predicted": 658835,
+      "residual_pct": 2225.8
+    },
+    {
+      "property_id": 4395676,
+      "address": "1406/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15323500,
+      "predicted": 658835,
+      "residual_pct": 2225.8
+    },
+    {
+      "property_id": 4395676,
+      "address": "1506/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15323500,
+      "predicted": 658835,
+      "residual_pct": 2225.8
+    },
+    {
+      "property_id": 4395676,
+      "address": "2002/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15323500,
+      "predicted": 658835,
+      "residual_pct": 2225.8
+    },
+    {
+      "property_id": 4395676,
+      "address": "2106/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15323500,
+      "predicted": 658835,
+      "residual_pct": 2225.8
+    },
+    {
+      "property_id": 4395676,
+      "address": "2402/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15323500,
+      "predicted": 658835,
+      "residual_pct": 2225.8
+    },
+    {
+      "property_id": 4395676,
+      "address": "3308/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 14648000,
+      "predicted": 637423,
+      "residual_pct": 2198.0
+    },
+    {
+      "property_id": 4395676,
+      "address": "3604/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 14648000,
+      "predicted": 637423,
+      "residual_pct": 2198.0
+    },
+    {
+      "property_id": 4395676,
+      "address": "3104/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 14648000,
+      "predicted": 637423,
+      "residual_pct": 2198.0
+    },
+    {
+      "property_id": 4395676,
+      "address": "3108/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 14648000,
+      "predicted": 637423,
+      "residual_pct": 2198.0
+    },
+    {
+      "property_id": 4395676,
+      "address": "3204/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 14648000,
+      "predicted": 637423,
+      "residual_pct": 2198.0
+    },
+    {
+      "property_id": 4395676,
+      "address": "3208/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 14648000,
+      "predicted": 637423,
+      "residual_pct": 2198.0
+    },
+    {
+      "property_id": 4395676,
+      "address": "3304/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 14648000,
+      "predicted": 637423,
+      "residual_pct": 2198.0
+    },
+    {
+      "property_id": 4408093,
+      "address": "BARK HUT RD, WOOLGOOLGA",
+      "post_code": "2456",
+      "property_type": "house",
+      "date": "2022-08-02",
+      "actual": 14500000,
+      "predicted": 646297,
+      "residual_pct": 2143.6
+    },
+    {
+      "property_id": 4395676,
+      "address": "3709/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 14648000,
+      "predicted": 658835,
+      "residual_pct": 2123.3
+    },
+    {
+      "property_id": 4395676,
+      "address": "3110/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 14648000,
+      "predicted": 658835,
+      "residual_pct": 2123.3
+    },
+    {
+      "property_id": 4395676,
+      "address": "3210/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 14648000,
+      "predicted": 658835,
+      "residual_pct": 2123.3
+    },
+    {
+      "property_id": 4395676,
+      "address": "3306/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 14648000,
+      "predicted": 658835,
+      "residual_pct": 2123.3
+    },
+    {
+      "property_id": 4395676,
+      "address": "3002/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 14648000,
+      "predicted": 658835,
+      "residual_pct": 2123.3
+    },
+    {
+      "property_id": 4395676,
+      "address": "2207/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15323500,
+      "predicted": 692070,
+      "residual_pct": 2114.2
+    },
+    {
+      "property_id": 4395676,
+      "address": "2307/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15323500,
+      "predicted": 692070,
+      "residual_pct": 2114.2
+    },
+    {
+      "property_id": 4403428,
+      "address": "55 MCKENZIE CRES, GOULBURN",
+      "post_code": "2580",
+      "property_type": "house",
+      "date": "2022-12-15",
+      "actual": 3600000,
+      "predicted": 166711,
+      "residual_pct": 2059.4
+    },
+    {
+      "property_id": 4403429,
+      "address": "57 MCKENZIE CRES, GOULBURN",
+      "post_code": "2580",
+      "property_type": "house",
+      "date": "2022-12-15",
+      "actual": 3600000,
+      "predicted": 166711,
+      "residual_pct": 2059.4
+    },
+    {
+      "property_id": 4403427,
+      "address": "53 MCKENZIE CRES, GOULBURN",
+      "post_code": "2580",
+      "property_type": "house",
+      "date": "2022-12-15",
+      "actual": 3600000,
+      "predicted": 166711,
+      "residual_pct": 2059.4
+    },
+    {
+      "property_id": 4403426,
+      "address": "51 MCKENZIE CRES, GOULBURN",
+      "post_code": "2580",
+      "property_type": "house",
+      "date": "2022-12-15",
+      "actual": 3600000,
+      "predicted": 166711,
+      "residual_pct": 2059.4
+    },
+    {
+      "property_id": 2856536,
+      "address": "PLAYFAIR RD, NORTH CURL CURL",
+      "post_code": "2099",
+      "property_type": "house",
+      "date": "2023-04-28",
+      "actual": 8350000,
+      "predicted": 389380,
+      "residual_pct": 2044.4
+    },
+    {
+      "property_id": 4395676,
+      "address": "3106/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 14648000,
+      "predicted": 692070,
+      "residual_pct": 2016.5
+    },
+    {
+      "property_id": 4395676,
+      "address": "3006/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 14648000,
+      "predicted": 692070,
+      "residual_pct": 2016.5
+    },
+    {
+      "property_id": 4395676,
+      "address": "3206/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 14648000,
+      "predicted": 692070,
+      "residual_pct": 2016.5
+    },
+    {
+      "property_id": 4395676,
+      "address": "4507/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 16199500,
+      "predicted": 773538,
+      "residual_pct": 1994.2
+    },
+    {
+      "property_id": 4395676,
+      "address": "4307/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 16199500,
+      "predicted": 773538,
+      "residual_pct": 1994.2
+    },
+    {
+      "property_id": 4395676,
+      "address": "4207/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 16199500,
+      "predicted": 773538,
+      "residual_pct": 1994.2
+    },
+    {
+      "property_id": 4461701,
+      "address": "22 WILLIAM ST, KARUAH",
+      "post_code": "2324",
+      "property_type": "house",
+      "date": "2023-05-08",
+      "actual": 12000000,
+      "predicted": 578306,
+      "residual_pct": 1975.0
+    },
+    {
+      "property_id": 4456528,
+      "address": "29 LOGISTIC AVE, WESTDALE",
+      "post_code": "2340",
+      "property_type": "house",
+      "date": "2023-04-14",
+      "actual": 3500000,
+      "predicted": 168890,
+      "residual_pct": 1972.4
+    },
+    {
+      "property_id": 4071005,
+      "address": "316 CLARINDA ST, PARKES",
+      "post_code": "2870",
+      "property_type": "house",
+      "date": "2023-04-24",
+      "actual": 8900000,
+      "predicted": 435287,
+      "residual_pct": 1944.6
+    },
+    {
+      "property_id": 4489208,
+      "address": "HOCKEYS LANE, CAMBEWARRA",
+      "post_code": "2540",
+      "property_type": "house",
+      "date": "2023-04-28",
+      "actual": 17289800,
+      "predicted": 855214,
+      "residual_pct": 1921.7
+    },
+    {
+      "property_id": 4058750,
+      "address": "19 KAMILAROI HWY, NARRABRI",
+      "post_code": "2390",
+      "property_type": "house",
+      "date": "2022-09-09",
+      "actual": 3186600,
+      "predicted": 158445,
+      "residual_pct": 1911.2
+    },
+    {
+      "property_id": 4316396,
+      "address": "39 B/5 ST ANNES ST, RYDE",
+      "post_code": "2112",
+      "property_type": "unit",
+      "date": "2022-04-01",
+      "actual": 12900000,
+      "predicted": 650963,
+      "residual_pct": 1881.7
+    },
+    {
+      "property_id": 4316396,
+      "address": "37 B/5 ST ANNES ST, RYDE",
+      "post_code": "2112",
+      "property_type": "unit",
+      "date": "2022-04-01",
+      "actual": 12900000,
+      "predicted": 650963,
+      "residual_pct": 1881.7
+    },
+    {
+      "property_id": 4316396,
+      "address": "30 B/5 ST ANNES ST, RYDE",
+      "post_code": "2112",
+      "property_type": "unit",
+      "date": "2022-04-01",
+      "actual": 12900000,
+      "predicted": 650963,
+      "residual_pct": 1881.7
+    },
+    {
+      "property_id": 4316396,
+      "address": "25 B/5 ST ANNES ST, RYDE",
+      "post_code": "2112",
+      "property_type": "unit",
+      "date": "2022-04-01",
+      "actual": 12900000,
+      "predicted": 650963,
+      "residual_pct": 1881.7
+    },
+    {
+      "property_id": 4316396,
+      "address": "23 B/5 ST ANNES ST, RYDE",
+      "post_code": "2112",
+      "property_type": "unit",
+      "date": "2022-04-01",
+      "actual": 12900000,
+      "predicted": 650963,
+      "residual_pct": 1881.7
+    },
+    {
+      "property_id": 4316396,
+      "address": "18 B/5 ST ANNES ST, RYDE",
+      "post_code": "2112",
+      "property_type": "unit",
+      "date": "2022-04-01",
+      "actual": 12900000,
+      "predicted": 650963,
+      "residual_pct": 1881.7
+    },
+    {
+      "property_id": 4316396,
+      "address": "16 B/5 ST ANNES ST, RYDE",
+      "post_code": "2112",
+      "property_type": "unit",
+      "date": "2022-04-01",
+      "actual": 12900000,
+      "predicted": 650963,
+      "residual_pct": 1881.7
+    },
+    {
+      "property_id": 4316396,
+      "address": "14 B/5 ST ANNES ST, RYDE",
+      "post_code": "2112",
+      "property_type": "unit",
+      "date": "2022-04-01",
+      "actual": 12900000,
+      "predicted": 650963,
+      "residual_pct": 1881.7
+    },
+    {
+      "property_id": 4316396,
+      "address": "32 B/5 ST ANNES ST, RYDE",
+      "post_code": "2112",
+      "property_type": "unit",
+      "date": "2022-04-01",
+      "actual": 12900000,
+      "predicted": 650963,
+      "residual_pct": 1881.7
+    },
+    {
+      "property_id": 2663192,
+      "address": "ALPINE WAY, CRACKENBACK",
+      "post_code": "2627",
+      "property_type": "house",
+      "date": "2023-03-02",
+      "actual": 15400000,
+      "predicted": 788420,
+      "residual_pct": 1853.3
+    },
+    {
+      "property_id": 298930,
+      "address": "1/54 JOHN ST, SINGLETON",
+      "post_code": "2330",
+      "property_type": "unit",
+      "date": "2022-07-19",
+      "actual": 8100000,
+      "predicted": 415744,
+      "residual_pct": 1848.3
+    },
+    {
+      "property_id": 298930,
+      "address": "7/54 JOHN ST, SINGLETON",
+      "post_code": "2330",
+      "property_type": "unit",
+      "date": "2022-07-19",
+      "actual": 8100000,
+      "predicted": 415744,
+      "residual_pct": 1848.3
+    },
+    {
+      "property_id": 298930,
+      "address": "4/54 JOHN ST, SINGLETON",
+      "post_code": "2330",
+      "property_type": "unit",
+      "date": "2022-07-19",
+      "actual": 8100000,
+      "predicted": 415744,
+      "residual_pct": 1848.3
+    },
+    {
+      "property_id": 298930,
+      "address": "2/54 JOHN ST, SINGLETON",
+      "post_code": "2330",
+      "property_type": "unit",
+      "date": "2022-07-19",
+      "actual": 8100000,
+      "predicted": 415744,
+      "residual_pct": 1848.3
+    },
+    {
+      "property_id": 298930,
+      "address": "6/54 JOHN ST, SINGLETON",
+      "post_code": "2330",
+      "property_type": "unit",
+      "date": "2022-07-19",
+      "actual": 8100000,
+      "predicted": 415744,
+      "residual_pct": 1848.3
+    },
+    {
+      "property_id": 298930,
+      "address": "8/54 JOHN ST, SINGLETON",
+      "post_code": "2330",
+      "property_type": "unit",
+      "date": "2022-07-19",
+      "actual": 8100000,
+      "predicted": 415744,
+      "residual_pct": 1848.3
+    },
+    {
+      "property_id": 4395676,
+      "address": "2803/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15477000,
+      "predicted": 810650,
+      "residual_pct": 1809.2
+    },
+    {
+      "property_id": 4395676,
+      "address": "2403/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15323500,
+      "predicted": 810650,
+      "residual_pct": 1790.3
+    },
+    {
+      "property_id": 4395676,
+      "address": "4007/12 PHILLIP ST, PARRAMATTA",
+      "post_code": "2150",
+      "property_type": "unit",
+      "date": "2022-10-14",
+      "actual": 15323500,
+      "predicted": 810650,
+      "residual_pct": 1790.3
+    },
+    {
+      "property_id": 4403425,
+      "address": "49 MCKENZIE CRES, GOULBURN",
+      "post_code": "2580",
+      "property_type": "house",
+      "date": "2022-12-15",
+      "actual": 3600000,
+      "predicted": 192245,
+      "residual_pct": 1772.6
+    },
+    {
+      "property_id": 4403424,
+      "address": "47 MCKENZIE CRES, GOULBURN",
+      "post_code": "2580",
+      "property_type": "house",
+      "date": "2022-12-15",
+      "actual": 3600000,
+      "predicted": 192245,
+      "residual_pct": 1772.6
+    },
+    {
+      "property_id": 4403423,
+      "address": "45 MCKENZIE CRES, GOULBURN",
+      "post_code": "2580",
+      "property_type": "house",
+      "date": "2022-12-15",
+      "actual": 3600000,
+      "predicted": 192245,
+      "residual_pct": 1772.6
+    },
+    {
+      "property_id": 1425930,
+      "address": "288 A LAKEMBA ST, WILEY PARK",
+      "post_code": "2195",
+      "property_type": "house",
+      "date": "2023-09-27",
+      "actual": 14300000,
+      "predicted": 771916,
+      "residual_pct": 1752.5
+    },
+    {
+      "property_id": 4520238,
+      "address": "24 WILLIAM ST, KARUAH",
+      "post_code": "2324",
+      "property_type": "house",
+      "date": "2023-05-08",
+      "actual": 12000000,
+      "predicted": 651873,
+      "residual_pct": 1740.8
+    },
+    {
+      "property_id": 4163275,
+      "address": "22/9 C GIBBONS ST, REDFERN",
+      "post_code": "2016",
+      "property_type": "unit",
+      "date": "2024-01-19",
+      "actual": 10330000,
+      "predicted": 563362,
+      "residual_pct": 1733.6
+    },
+    {
+      "property_id": 4163275,
+      "address": "19/9 C GIBBONS ST, REDFERN",
+      "post_code": "2016",
+      "property_type": "unit",
+      "date": "2024-01-19",
+      "actual": 10330000,
+      "predicted": 563362,
+      "residual_pct": 1733.6
+    },
+    {
+      "property_id": 4517273,
+      "address": "101/142 ALBANY ST, POINT FREDERICK",
+      "post_code": "2250",
+      "property_type": "unit",
+      "date": "2022-12-22",
+      "actual": 7897074,
+      "predicted": 438462,
+      "residual_pct": 1701.1
+    },
+    {
+      "property_id": 4403433,
+      "address": "8 MCKENZIE CRES, GOULBURN",
+      "post_code": "2580",
+      "property_type": "house",
+      "date": "2022-12-15",
+      "actual": 3600000,
+      "predicted": 201197,
+      "residual_pct": 1689.3
+    },
+    {
+      "property_id": 4403432,
+      "address": "10 MCKENZIE CRES, GOULBURN",
+      "post_code": "2580",
+      "property_type": "house",
+      "date": "2022-12-15",
+      "actual": 3600000,
+      "predicted": 201197,
+      "residual_pct": 1689.3
+    },
+    {
+      "property_id": 2848006,
+      "address": "12/287 MILITARY RD, CREMORNE",
+      "post_code": "2090",
+      "property_type": "unit",
+      "date": "2022-05-06",
+      "actual": 19300000,
+      "predicted": 1083705,
+      "residual_pct": 1680.9
+    },
+    {
+      "property_id": 2848006,
+      "address": "12/287 MILITARY RD, CREMORNE",
+      "post_code": "2090",
+      "property_type": "unit",
+      "date": "2022-05-06",
+      "actual": 19300000,
+      "predicted": 1083705,
+      "residual_pct": 1680.9
+    },
+    {
+      "property_id": 2848006,
+      "address": "12/287 MILITARY RD, CREMORNE",
+      "post_code": "2090",
+      "property_type": "unit",
+      "date": "2022-05-06",
+      "actual": 19300000,
+      "predicted": 1083705,
+      "residual_pct": 1680.9
+    },
+    {
+      "property_id": 2848006,
+      "address": "12/287 MILITARY RD, CREMORNE",
+      "post_code": "2090",
+      "property_type": "unit",
+      "date": "2022-05-06",
+      "actual": 19300000,
+      "predicted": 1083705,
+      "residual_pct": 1680.9
+    },
+    {
+      "property_id": 2848006,
+      "address": "12/287 MILITARY RD, CREMORNE",
+      "post_code": "2090",
+      "property_type": "unit",
+      "date": "2022-05-06",
+      "actual": 19300000,
+      "predicted": 1083705,
+      "residual_pct": 1680.9
+    },
+    {
+      "property_id": 2848006,
+      "address": "12/287 MILITARY RD, CREMORNE",
+      "post_code": "2090",
+      "property_type": "unit",
+      "date": "2022-05-06",
+      "actual": 19300000,
+      "predicted": 1083705,
+      "residual_pct": 1680.9
+    },
+    {
+      "property_id": 2848006,
+      "address": "12/287 MILITARY RD, CREMORNE",
+      "post_code": "2090",
+      "property_type": "unit",
+      "date": "2022-05-06",
+      "actual": 19300000,
+      "predicted": 1083705,
+      "residual_pct": 1680.9
+    },
+    {
+      "property_id": 2848006,
+      "address": "12/287 MILITARY RD, CREMORNE",
+      "post_code": "2090",
+      "property_type": "unit",
+      "date": "2022-05-06",
+      "actual": 19300000,
+      "predicted": 1083705,
+      "residual_pct": 1680.9
+    },
+    {
+      "property_id": 4480882,
+      "address": "DICKSON RD, LOXFORD",
+      "post_code": "2326",
+      "property_type": "house",
+      "date": "2022-02-14",
+      "actual": 6919000,
+      "predicted": 388792,
+      "residual_pct": 1679.6
+    },
+    {
+      "property_id": 4532907,
+      "address": "TINWORTH DR, JINDABYNE",
+      "post_code": "2627",
+      "property_type": "house",
+      "date": "2023-03-02",
+      "actual": 15400000,
+      "predicted": 866624,
+      "residual_pct": 1677.0
+    },
+    {
+      "property_id": 3925805,
+      "address": "21 AUBURN ST, WOLLONGONG",
+      "post_code": "2500",
+      "property_type": "house",
+      "date": "2023-10-18",
+      "actual": 13000000,
+      "predicted": 733976,
+      "residual_pct": 1671.2
+    },
+    {
+      "property_id": 4241844,
+      "address": "32 TANGERINE ST, GILLIESTON HEIGHTS",
+      "post_code": "2321",
+      "property_type": "house",
+      "date": "2022-12-22",
+      "actual": 10030000,
+      "predicted": 569171,
+      "residual_pct": 1662.2
+    },
+    {
+      "property_id": 3477156,
+      "address": "74 GREGADOO RD, LAKE ALBERT",
+      "post_code": "2650",
+      "property_type": "house",
+      "date": "2022-02-01",
+      "actual": 17600000,
+      "predicted": 999102,
+      "residual_pct": 1661.6
+    },
+    {
+      "property_id": 3479931,
+      "address": "142 ACACIA CL, KANAHOOKA",
+      "post_code": "2530",
+      "property_type": "house",
+      "date": "2022-03-08",
+      "actual": 7000000,
+      "predicted": 402026,
+      "residual_pct": 1641.2
+    },
+    {
+      "property_id": 3479931,
+      "address": "142 ACACIA CL, KANAHOOKA",
+      "post_code": "2530",
+      "property_type": "house",
+      "date": "2022-03-08",
+      "actual": 7000000,
+      "predicted": 402026,
+      "residual_pct": 1641.2
+    },
+    {
+      "property_id": 3479924,
+      "address": "135 LAKELINE DR, KANAHOOKA",
+      "post_code": "2530",
+      "property_type": "house",
+      "date": "2022-03-08",
+      "actual": 7000000,
+      "predicted": 402026,
+      "residual_pct": 1641.2
+    }
+  ],
+  "underpriced": [
+    {
+      "property_id": 170679,
+      "address": "479 MARTINSVILLE RD, MARTINSVILLE",
+      "post_code": "2265",
+      "property_type": "house",
+      "date": "2022-11-25",
+      "actual": 230000,
+      "predicted": 54215912,
+      "residual_pct": -99.6
+    },
+    {
+      "property_id": 1641239,
+      "address": "25 YANDERRA AVE, BANGOR",
+      "post_code": "2234",
+      "property_type": "house",
+      "date": "2023-12-13",
+      "actual": 250000,
+      "predicted": 49390144,
+      "residual_pct": -99.5
+    },
+    {
+      "property_id": 58103,
+      "address": "114 KALINDA RD, BAR POINT",
+      "post_code": "2083",
+      "property_type": "house",
+      "date": "2022-01-13",
+      "actual": 256000,
+      "predicted": 34417852,
+      "residual_pct": -99.3
+    },
+    {
+      "property_id": 2199133,
+      "address": "LOFTUS ST, ANGUS",
+      "post_code": "2765",
+      "property_type": "house",
+      "date": "2022-05-19",
+      "actual": 220000,
+      "predicted": 26983726,
+      "residual_pct": -99.2
+    },
+    {
+      "property_id": 1182946,
+      "address": "172 RAJANI RD, HELENSBURGH",
+      "post_code": "2508",
+      "property_type": "house",
+      "date": "2023-06-13",
+      "actual": 350000,
+      "predicted": 38361264,
+      "residual_pct": -99.1
+    },
+    {
+      "property_id": 3409929,
+      "address": "5 OLD TUGGERAH RD, KANGY ANGY",
+      "post_code": "2258",
+      "property_type": "house",
+      "date": "2022-07-14",
+      "actual": 261250,
+      "predicted": 27011378,
+      "residual_pct": -99.0
+    },
+    {
+      "property_id": 1641473,
+      "address": "54 R YATES RD, BANGOR",
+      "post_code": "2234",
+      "property_type": "house",
+      "date": "2023-10-13",
+      "actual": 550000,
+      "predicted": 41827104,
+      "residual_pct": -98.7
+    },
+    {
+      "property_id": 2560208,
+      "address": "2 LAPSTONE PL, LEONAY",
+      "post_code": "2750",
+      "property_type": "house",
+      "date": "2022-04-26",
+      "actual": 1000000,
+      "predicted": 74701960,
+      "residual_pct": -98.7
+    },
+    {
+      "property_id": 170524,
+      "address": "154 HAWKE MOUNT RD, DORA CREEK",
+      "post_code": "2264",
+      "property_type": "house",
+      "date": "2022-06-14",
+      "actual": 780000,
+      "predicted": 57165528,
+      "residual_pct": -98.6
+    },
+    {
+      "property_id": 3798589,
+      "address": "57 CONLEYS RD, MARTINSVILLE",
+      "post_code": "2265",
+      "property_type": "house",
+      "date": "2022-05-30",
+      "actual": 600000,
+      "predicted": 38698284,
+      "residual_pct": -98.4
+    },
+    {
+      "property_id": 2521524,
+      "address": "335 THIRTEENTH AVE, AUSTRAL",
+      "post_code": "2179",
+      "property_type": "house",
+      "date": "2022-07-21",
+      "actual": 1120000,
+      "predicted": 54388156,
+      "residual_pct": -97.9
+    },
+    {
+      "property_id": 171025,
+      "address": "39 BINALONG WAY, WYEE",
+      "post_code": "2259",
+      "property_type": "house",
+      "date": "2022-10-13",
+      "actual": 1175000,
+      "predicted": 56140528,
+      "residual_pct": -97.9
+    },
+    {
+      "property_id": 350861,
+      "address": "35 GOLDING GR, WYONG",
+      "post_code": "2259",
+      "property_type": "house",
+      "date": "2022-02-04",
+      "actual": 330000,
+      "predicted": 14769542,
+      "residual_pct": -97.8
+    },
+    {
+      "property_id": 1189541,
+      "address": "2 JOHN CLEARY PL, CONISTON",
+      "post_code": "2500",
+      "property_type": "house",
+      "date": "2023-09-08",
+      "actual": 550000,
+      "predicted": 24205962,
+      "residual_pct": -97.7
+    },
+    {
+      "property_id": 52946,
+      "address": "2762 HAWKESBURY RVR, BAR POINT",
+      "post_code": "2083",
+      "property_type": "house",
+      "date": "2022-04-01",
+      "actual": 300000,
+      "predicted": 12720514,
+      "residual_pct": -97.6
+    },
+    {
+      "property_id": 3409931,
+      "address": "7 OLD TUGGERAH RD, KANGY ANGY",
+      "post_code": "2258",
+      "property_type": "house",
+      "date": "2022-07-14",
+      "actual": 261250,
+      "predicted": 10674097,
+      "residual_pct": -97.6
+    },
+    {
+      "property_id": 1708860,
+      "address": "OLD COAST RD, KORORA",
+      "post_code": "2450",
+      "property_type": "house",
+      "date": "2023-06-01",
+      "actual": 250100,
+      "predicted": 9241803,
+      "residual_pct": -97.3
+    },
+    {
+      "property_id": 73503,
+      "address": "910 OYSTER SHELL RD, MANGROVE CREEK",
+      "post_code": "2250",
+      "property_type": "house",
+      "date": "2023-12-21",
+      "actual": 1775000,
+      "predicted": 64997204,
+      "residual_pct": -97.3
+    },
+    {
+      "property_id": 2499627,
+      "address": "36 LYN PDE, PRESTONS",
+      "post_code": "2170",
+      "property_type": "house",
+      "date": "2022-05-11",
+      "actual": 875000,
+      "predicted": 31378422,
+      "residual_pct": -97.2
+    },
+    {
+      "property_id": 1199249,
+      "address": "WINDANG RD, PRIMBEE",
+      "post_code": "2502",
+      "property_type": "house",
+      "date": "2022-09-16",
+      "actual": 1100000,
+      "predicted": 37213292,
+      "residual_pct": -97.0
+    },
+    {
+      "property_id": 3828318,
+      "address": "352 BRINGELLY RD, AUSTRAL",
+      "post_code": "2179",
+      "property_type": "house",
+      "date": "2023-05-01",
+      "actual": 376800,
+      "predicted": 12001393,
+      "residual_pct": -96.9
+    },
+    {
+      "property_id": 4467281,
+      "address": "31 WOODOAK RD, KARUAH",
+      "post_code": "2324",
+      "property_type": "house",
+      "date": "2023-06-23",
+      "actual": 600000,
+      "predicted": 19077878,
+      "residual_pct": -96.9
+    },
+    {
+      "property_id": 3744675,
+      "address": "10 HAMPDEN AVE, DARLING POINT",
+      "post_code": "2027",
+      "property_type": "house",
+      "date": "2022-05-06",
+      "actual": 360000,
+      "predicted": 11427503,
+      "residual_pct": -96.8
+    },
+    {
+      "property_id": 2923816,
+      "address": "1839 PACIFIC HWY, TOMAGO",
+      "post_code": "2322",
+      "property_type": "house",
+      "date": "2023-01-24",
+      "actual": 758450,
+      "predicted": 22788200,
+      "residual_pct": -96.7
+    },
+    {
+      "property_id": 52994,
+      "address": "2224 HAWKESBURY RVR, BAR POINT",
+      "post_code": "2083",
+      "property_type": "house",
+      "date": "2023-09-21",
+      "actual": 325000,
+      "predicted": 9560500,
+      "residual_pct": -96.6
+    },
+    {
+      "property_id": 93581,
+      "address": "6540 WISEMANS FERRY RD, GUNDERMAN",
+      "post_code": "2775",
+      "property_type": "house",
+      "date": "2022-01-11",
+      "actual": 300000,
+      "predicted": 8643405,
+      "residual_pct": -96.5
+    },
+    {
+      "property_id": 3501055,
+      "address": "2550 HAWKESBURY RVR, BAR POINT",
+      "post_code": "2083",
+      "property_type": "house",
+      "date": "2022-01-10",
+      "actual": 600000,
+      "predicted": 14748823,
+      "residual_pct": -95.9
+    },
+    {
+      "property_id": 2491044,
+      "address": "610 FIFTEENTH AVE, AUSTRAL",
+      "post_code": "2179",
+      "property_type": "house",
+      "date": "2022-12-22",
+      "actual": 2200000,
+      "predicted": 52608840,
+      "residual_pct": -95.8
+    },
+    {
+      "property_id": 171198,
+      "address": "160 STINGAREE POINT DR, DORA CREEK",
+      "post_code": "2264",
+      "property_type": "house",
+      "date": "2022-12-23",
+      "actual": 2650000,
+      "predicted": 61226924,
+      "residual_pct": -95.7
+    },
+    {
+      "property_id": 1070274,
+      "address": "148 GREENSLOPES AVE, TOMERONG",
+      "post_code": "2540",
+      "property_type": "house",
+      "date": "2022-06-02",
+      "actual": 280000,
+      "predicted": 6249882,
+      "residual_pct": -95.5
+    },
+    {
+      "property_id": 50530,
+      "address": "107 GLENWORTH VALLEY RD, WENDOREE PARK",
+      "post_code": "2250",
+      "property_type": "house",
+      "date": "2023-12-12",
+      "actual": 355000,
+      "predicted": 7559150,
+      "residual_pct": -95.3
+    },
+    {
+      "property_id": 93650,
+      "address": "5596 WISEMANS FERRY RD, GUNDERMAN",
+      "post_code": "2775",
+      "property_type": "house",
+      "date": "2022-10-17",
+      "actual": 268000,
+      "predicted": 5674054,
+      "residual_pct": -95.3
+    },
+    {
+      "property_id": 67734,
+      "address": "14 MOOGA AVE, SPENCER",
+      "post_code": "2775",
+      "property_type": "house",
+      "date": "2022-10-18",
+      "actual": 280000,
+      "predicted": 5814502,
+      "residual_pct": -95.2
+    },
+    {
+      "property_id": 3347515,
+      "address": "316 HERONS CREEK RD, HERONS CREEK",
+      "post_code": "2439",
+      "property_type": "house",
+      "date": "2023-05-19",
+      "actual": 600000,
+      "predicted": 12142978,
+      "residual_pct": -95.1
+    },
+    {
+      "property_id": 289461,
+      "address": "1733 PACIFIC HWY, TOMAGO",
+      "post_code": "2322",
+      "property_type": "house",
+      "date": "2023-01-24",
+      "actual": 1280500,
+      "predicted": 25615060,
+      "residual_pct": -95.0
+    },
+    {
+      "property_id": 171119,
+      "address": "192 SAULS RD, MANDALONG",
+      "post_code": "2264",
+      "property_type": "house",
+      "date": "2023-09-15",
+      "actual": 955000,
+      "predicted": 19023990,
+      "residual_pct": -95.0
+    },
+    {
+      "property_id": 658929,
+      "address": "237 NEW LINE RD, DURAL",
+      "post_code": "2158",
+      "property_type": "house",
+      "date": "2023-12-11",
+      "actual": 250000,
+      "predicted": 4951430,
+      "residual_pct": -95.0
+    },
+    {
+      "property_id": 93749,
+      "address": "4712 WISEMANS FERRY RD, SPENCER",
+      "post_code": "2775",
+      "property_type": "house",
+      "date": "2023-09-08",
+      "actual": 295000,
+      "predicted": 5840283,
+      "residual_pct": -94.9
+    },
+    {
+      "property_id": 2216402,
+      "address": "37 PERTH ST, VINEYARD",
+      "post_code": "2765",
+      "property_type": "house",
+      "date": "2022-10-14",
+      "actual": 620000,
+      "predicted": 11960146,
+      "residual_pct": -94.8
+    },
+    {
+      "property_id": 50545,
+      "address": "73 GLENWORTH VALLEY RD, WENDOREE PARK",
+      "post_code": "2250",
+      "property_type": "house",
+      "date": "2022-09-06",
+      "actual": 257000,
+      "predicted": 4919756,
+      "residual_pct": -94.8
+    },
+    {
+      "property_id": 93768,
+      "address": "4624 WISEMANS FERRY RD, SPENCER",
+      "post_code": "2775",
+      "property_type": "house",
+      "date": "2023-08-24",
+      "actual": 1000000,
+      "predicted": 18791956,
+      "residual_pct": -94.7
+    },
+    {
+      "property_id": 3958908,
+      "address": "734 OXLEY HWY, WALCHA ROAD",
+      "post_code": "2354",
+      "property_type": "house",
+      "date": "2023-11-06",
+      "actual": 400000,
+      "predicted": 7435394,
+      "residual_pct": -94.6
+    },
+    {
+      "property_id": 3649865,
+      "address": "110 COOK DR, COFFS HARBOUR",
+      "post_code": "2450",
+      "property_type": "house",
+      "date": "2022-03-24",
+      "actual": 700000,
+      "predicted": 12943575,
+      "residual_pct": -94.6
+    },
+    {
+      "property_id": 73527,
+      "address": "182 OYSTER SHELL RD, LOWER MANGROVE",
+      "post_code": "2250",
+      "property_type": "house",
+      "date": "2022-08-26",
+      "actual": 2750000,
+      "predicted": 50631848,
+      "residual_pct": -94.6
+    },
+    {
+      "property_id": 1381000,
+      "address": "219 TOWER ST, PANANIA",
+      "post_code": "2213",
+      "property_type": "house",
+      "date": "2022-06-28",
+      "actual": 500000,
+      "predicted": 9101611,
+      "residual_pct": -94.5
+    },
+    {
+      "property_id": 3828670,
+      "address": "4/65 BELMORE RD, RANDWICK",
+      "post_code": "2031",
+      "property_type": "unit",
+      "date": "2022-07-22",
+      "actual": 760000,
+      "predicted": 13767514,
+      "residual_pct": -94.5
+    },
+    {
+      "property_id": 73524,
+      "address": "235 OYSTER SHELL RD, LOWER MANGROVE",
+      "post_code": "2250",
+      "property_type": "house",
+      "date": "2023-10-05",
+      "actual": 1200000,
+      "predicted": 21704996,
+      "residual_pct": -94.5
+    },
+    {
+      "property_id": 50572,
+      "address": "17 GLENWORTH VALLEY RD, WENDOREE PARK",
+      "post_code": "2250",
+      "property_type": "house",
+      "date": "2022-09-09",
+      "actual": 275000,
+      "predicted": 4939446,
+      "residual_pct": -94.4
+    },
+    {
+      "property_id": 39810,
+      "address": "1416 HAWKESBURY RVR, COGRA BAY",
+      "post_code": "2083",
+      "property_type": "house",
+      "date": "2022-05-23",
+      "actual": 205000,
+      "predicted": 3618507,
+      "residual_pct": -94.3
+    },
+    {
+      "property_id": 170815,
+      "address": "87 ESCOTTS LANE, MARTINSVILLE",
+      "post_code": "2265",
+      "property_type": "house",
+      "date": "2023-09-06",
+      "actual": 1000000,
+      "predicted": 17308858,
+      "residual_pct": -94.2
+    },
+    {
+      "property_id": 93822,
+      "address": "4168 WISEMANS FERRY RD, SPENCER",
+      "post_code": "2775",
+      "property_type": "house",
+      "date": "2023-02-24",
+      "actual": 490000,
+      "predicted": 8423372,
+      "residual_pct": -94.2
+    },
+    {
+      "property_id": 67733,
+      "address": "12 MOOGA AVE, SPENCER",
+      "post_code": "2775",
+      "property_type": "house",
+      "date": "2023-08-18",
+      "actual": 205000,
+      "predicted": 3484138,
+      "residual_pct": -94.1
+    },
+    {
+      "property_id": 2511904,
+      "address": "135 OVERETT AVE, KEMPS CREEK",
+      "post_code": "2178",
+      "property_type": "house",
+      "date": "2022-06-23",
+      "actual": 2600000,
+      "predicted": 42399976,
+      "residual_pct": -93.9
+    },
+    {
+      "property_id": 1640096,
+      "address": "199 WORONORA RIVER, BARDEN RIDGE",
+      "post_code": "2234",
+      "property_type": "house",
+      "date": "2023-12-11",
+      "actual": 1425000,
+      "predicted": 23012576,
+      "residual_pct": -93.8
+    },
+    {
+      "property_id": 998867,
+      "address": "149 WOORARRA AVE, ELANORA HEIGHTS",
+      "post_code": "2101",
+      "property_type": "house",
+      "date": "2023-04-12",
+      "actual": 220000,
+      "predicted": 3528013,
+      "residual_pct": -93.8
+    },
+    {
+      "property_id": 2097126,
+      "address": "684 OLD SOUTH HEAD RD, ROSE BAY",
+      "post_code": "2029",
+      "property_type": "house",
+      "date": "2022-05-20",
+      "actual": 402500,
+      "predicted": 6334491,
+      "residual_pct": -93.6
+    },
+    {
+      "property_id": 50564,
+      "address": "35 GLENWORTH VALLEY RD, WENDOREE PARK",
+      "post_code": "2250",
+      "property_type": "house",
+      "date": "2022-03-14",
+      "actual": 260000,
+      "predicted": 4061620,
+      "residual_pct": -93.6
+    },
+    {
+      "property_id": 1708613,
+      "address": "1513 CORAMBA RD, CORAMBA",
+      "post_code": "2450",
+      "property_type": "house",
+      "date": "2022-12-16",
+      "actual": 680000,
+      "predicted": 10573007,
+      "residual_pct": -93.6
+    },
+    {
+      "property_id": 2632425,
+      "address": "810 QUAMBONE RD, COONAMBLE",
+      "post_code": "2829",
+      "property_type": "house",
+      "date": "2022-11-01",
+      "actual": 242420,
+      "predicted": 3730716,
+      "residual_pct": -93.5
+    },
+    {
+      "property_id": 58107,
+      "address": "110 KALINDA RD, BAR POINT",
+      "post_code": "2083",
+      "property_type": "house",
+      "date": "2022-04-07",
+      "actual": 225000,
+      "predicted": 3450203,
+      "residual_pct": -93.5
+    },
+    {
+      "property_id": 2487995,
+      "address": "33 DERWENT RD, BRINGELLY",
+      "post_code": "2556",
+      "property_type": "house",
+      "date": "2022-05-19",
+      "actual": 2850000,
+      "predicted": 43450024,
+      "residual_pct": -93.4
+    },
+    {
+      "property_id": 2680081,
+      "address": "ROWENA ST, ROWENA",
+      "post_code": "2387",
+      "property_type": "house",
+      "date": "2022-08-22",
+      "actual": 200000,
+      "predicted": 2965843,
+      "residual_pct": -93.3
+    },
+    {
+      "property_id": 3526448,
+      "address": "92 PRINCE CHARLES RD, FRENCHS FOREST",
+      "post_code": "2086",
+      "property_type": "house",
+      "date": "2023-11-03",
+      "actual": 200000,
+      "predicted": 2940984,
+      "residual_pct": -93.2
+    },
+    {
+      "property_id": 20601,
+      "address": "DOG HOLE RD, STOCKRINGTON",
+      "post_code": "2322",
+      "property_type": "house",
+      "date": "2022-07-26",
+      "actual": 540000,
+      "predicted": 7870150,
+      "residual_pct": -93.1
+    },
+    {
+      "property_id": 50582,
+      "address": "4 GLENWORTH VALLEY RD, WENDOREE PARK",
+      "post_code": "2250",
+      "property_type": "house",
+      "date": "2023-08-21",
+      "actual": 220000,
+      "predicted": 3193620,
+      "residual_pct": -93.1
+    },
+    {
+      "property_id": 1477774,
+      "address": "40 NORMAN ST, PEAKHURST",
+      "post_code": "2210",
+      "property_type": "house",
+      "date": "2022-10-13",
+      "actual": 500000,
+      "predicted": 7248117,
+      "residual_pct": -93.1
+    },
+    {
+      "property_id": 2825133,
+      "address": "59 MALIGAN LANE, MANDALONG",
+      "post_code": "2264",
+      "property_type": "house",
+      "date": "2023-08-21",
+      "actual": 1335000,
+      "predicted": 19083592,
+      "residual_pct": -93.0
+    },
+    {
+      "property_id": 50563,
+      "address": "37 GLENWORTH VALLEY RD, WENDOREE PARK",
+      "post_code": "2250",
+      "property_type": "house",
+      "date": "2022-05-31",
+      "actual": 285000,
+      "predicted": 4058426,
+      "residual_pct": -93.0
+    },
+    {
+      "property_id": 1189541,
+      "address": "2 JOHN CLEARY PL, CONISTON",
+      "post_code": "2500",
+      "property_type": "house",
+      "date": "2022-01-27",
+      "actual": 305556,
+      "predicted": 4340444,
+      "residual_pct": -93.0
+    },
+    {
+      "property_id": 956300,
+      "address": "185 EASTERN VALLEY WAY, MIDDLE COVE",
+      "post_code": "2068",
+      "property_type": "house",
+      "date": "2022-09-07",
+      "actual": 225000,
+      "predicted": 3190426,
+      "residual_pct": -92.9
+    },
+    {
+      "property_id": 2522894,
+      "address": "440 TWELFTH AVE, AUSTRAL",
+      "post_code": "2179",
+      "property_type": "house",
+      "date": "2022-03-29",
+      "actual": 2550000,
+      "predicted": 36128260,
+      "residual_pct": -92.9
+    },
+    {
+      "property_id": 715224,
+      "address": "76 TELEGRAPH RD, PYMBLE",
+      "post_code": "2073",
+      "property_type": "house",
+      "date": "2023-05-15",
+      "actual": 400000,
+      "predicted": 5659198,
+      "residual_pct": -92.9
+    },
+    {
+      "property_id": 93808,
+      "address": "4428 WISEMANS FERRY RD, SPENCER",
+      "post_code": "2775",
+      "property_type": "house",
+      "date": "2022-04-05",
+      "actual": 700000,
+      "predicted": 9728056,
+      "residual_pct": -92.8
+    },
+    {
+      "property_id": 2494516,
+      "address": "41 GREENDALE RD, BRINGELLY",
+      "post_code": "2556",
+      "property_type": "house",
+      "date": "2022-08-02",
+      "actual": 325000,
+      "predicted": 4444651,
+      "residual_pct": -92.7
+    },
+    {
+      "property_id": 979254,
+      "address": "23 BELLEVARDE PDE, MONA VALE",
+      "post_code": "2103",
+      "property_type": "house",
+      "date": "2023-02-28",
+      "actual": 242000,
+      "predicted": 3301699,
+      "residual_pct": -92.7
+    },
+    {
+      "property_id": 73508,
+      "address": "770 OYSTER SHELL RD, MANGROVE CREEK",
+      "post_code": "2250",
+      "property_type": "house",
+      "date": "2022-06-10",
+      "actual": 3250000,
+      "predicted": 44057556,
+      "residual_pct": -92.6
+    },
+    {
+      "property_id": 744005,
+      "address": "18 LA PEROUSE ST, FAIRLIGHT",
+      "post_code": "2094",
+      "property_type": "house",
+      "date": "2023-07-13",
+      "actual": 239200,
+      "predicted": 3202107,
+      "residual_pct": -92.5
+    },
+    {
+      "property_id": 3934879,
+      "address": "42 ORIENT ST, GRETA",
+      "post_code": "2334",
+      "property_type": "house",
+      "date": "2022-06-30",
+      "actual": 1100000,
+      "predicted": 14590206,
+      "residual_pct": -92.5
+    },
+    {
+      "property_id": 2521343,
+      "address": "118 WILLMINGTON RD, LUDDENHAM",
+      "post_code": "2745",
+      "property_type": "house",
+      "date": "2022-11-01",
+      "actual": 445000,
+      "predicted": 5805100,
+      "residual_pct": -92.3
+    },
+    {
+      "property_id": 93686,
+      "address": "4962 WISEMANS FERRY RD, SPENCER",
+      "post_code": "2775",
+      "property_type": "house",
+      "date": "2024-01-05",
+      "actual": 330000,
+      "predicted": 4302352,
+      "residual_pct": -92.3
+    },
+    {
+      "property_id": 52996,
+      "address": "2220 HAWKESBURY RVR, BAR POINT",
+      "post_code": "2083",
+      "property_type": "house",
+      "date": "2022-07-14",
+      "actual": 1100000,
+      "predicted": 14313301,
+      "residual_pct": -92.3
+    },
+    {
+      "property_id": 38285,
+      "address": "13 ANNE CL, NARARA",
+      "post_code": "2250",
+      "property_type": "house",
+      "date": "2022-04-04",
+      "actual": 1600000,
+      "predicted": 20819178,
+      "residual_pct": -92.3
+    },
+    {
+      "property_id": 2887984,
+      "address": "2100 HAWKESBURY RVR, BAR POINT",
+      "post_code": "2083",
+      "property_type": "house",
+      "date": "2022-09-08",
+      "actual": 850000,
+      "predicted": 10878959,
+      "residual_pct": -92.2
+    },
+    {
+      "property_id": 4502144,
+      "address": "33 HARDES AVE, MARYLAND",
+      "post_code": "2287",
+      "property_type": "house",
+      "date": "2023-10-20",
+      "actual": 605000,
+      "predicted": 7710071,
+      "residual_pct": -92.2
+    },
+    {
+      "property_id": 1980202,
+      "address": "8/153 BEAUCHAMP RD, MATRAVILLE",
+      "post_code": "2036",
+      "property_type": "unit",
+      "date": "2023-03-17",
+      "actual": 650000,
+      "predicted": 8272661,
+      "residual_pct": -92.1
+    },
+    {
+      "property_id": 1317426,
+      "address": "31 JOHN ST, LIDCOMBE",
+      "post_code": "2141",
+      "property_type": "house",
+      "date": "2022-05-17",
+      "actual": 260000,
+      "predicted": 3299631,
+      "residual_pct": -92.1
+    },
+    {
+      "property_id": 3762692,
+      "address": "5 A WAKEFORD RD, STRATHFIELD",
+      "post_code": "2135",
+      "property_type": "house",
+      "date": "2022-02-10",
+      "actual": 268000,
+      "predicted": 3338443,
+      "residual_pct": -92.0
+    },
+    {
+      "property_id": 1668685,
+      "address": "21 COOPER ST, BYRON BAY",
+      "post_code": "2481",
+      "property_type": "house",
+      "date": "2023-11-02",
+      "actual": 270000,
+      "predicted": 3360782,
+      "residual_pct": -92.0
+    },
+    {
+      "property_id": 55672,
+      "address": "105 HUMPHREYS RD, KINCUMBER SOUTH",
+      "post_code": "2251",
+      "property_type": "house",
+      "date": "2023-10-13",
+      "actual": 200000,
+      "predicted": 2479698,
+      "residual_pct": -91.9
+    },
+    {
+      "property_id": 1981033,
+      "address": "101/9 BISHOPS AVE, RANDWICK",
+      "post_code": "2031",
+      "property_type": "unit",
+      "date": "2023-06-09",
+      "actual": 220000,
+      "predicted": 2706334,
+      "residual_pct": -91.9
+    },
+    {
+      "property_id": 93585,
+      "address": "6240 WISEMANS FERRY RD, GUNDERMAN",
+      "post_code": "2775",
+      "property_type": "house",
+      "date": "2022-06-14",
+      "actual": 818000,
+      "predicted": 10055656,
+      "residual_pct": -91.9
+    },
+    {
+      "property_id": 702561,
+      "address": "6 LOCKSLEY ST, KILLARA",
+      "post_code": "2071",
+      "property_type": "house",
+      "date": "2023-06-03",
+      "actual": 288889,
+      "predicted": 3529315,
+      "residual_pct": -91.8
+    },
+    {
+      "property_id": 2150857,
+      "address": "61 WILLIAM ST, DARLINGHURST",
+      "post_code": "2010",
+      "property_type": "house",
+      "date": "2022-07-05",
+      "actual": 446875,
+      "predicted": 5444340,
+      "residual_pct": -91.8
+    },
+    {
+      "property_id": 2150857,
+      "address": "61 WILLIAM ST, DARLINGHURST",
+      "post_code": "2010",
+      "property_type": "house",
+      "date": "2022-07-05",
+      "actual": 446875,
+      "predicted": 5444340,
+      "residual_pct": -91.8
+    },
+    {
+      "property_id": 761921,
+      "address": "1/11 MYAHGAH RD, MOSMAN",
+      "post_code": "2088",
+      "property_type": "unit",
+      "date": "2022-05-11",
+      "actual": 270000,
+      "predicted": 3247382,
+      "residual_pct": -91.7
+    },
+    {
+      "property_id": 4433022,
+      "address": "395 RED HILL RD, LLOYD",
+      "post_code": "2650",
+      "property_type": "house",
+      "date": "2022-10-26",
+      "actual": 540000,
+      "predicted": 6491676,
+      "residual_pct": -91.7
+    },
+    {
+      "property_id": 59070,
+      "address": "25 KELYNACK RD, MANGROVE MOUNTAIN",
+      "post_code": "2250",
+      "property_type": "house",
+      "date": "2023-02-02",
+      "actual": 2650000,
+      "predicted": 31193674,
+      "residual_pct": -91.5
+    },
+    {
+      "property_id": 929693,
+      "address": "8 OCEAN VIEW WAY, BELROSE",
+      "post_code": "2085",
+      "property_type": "house",
+      "date": "2023-04-13",
+      "actual": 200000,
+      "predicted": 2351517,
+      "residual_pct": -91.5
+    },
+    {
+      "property_id": 348644,
+      "address": "44 BRADLEY LANE, KULNURA",
+      "post_code": "2250",
+      "property_type": "house",
+      "date": "2023-01-23",
+      "actual": 206250,
+      "predicted": 2423281,
+      "residual_pct": -91.5
+    },
+    {
+      "property_id": 905187,
+      "address": "17 CHARD RD, BROOKVALE",
+      "post_code": "2100",
+      "property_type": "house",
+      "date": "2023-09-28",
+      "actual": 280000,
+      "predicted": 3272667,
+      "residual_pct": -91.4
+    },
+    {
+      "property_id": 905337,
+      "address": "7 CHATHAM CL, BELROSE",
+      "post_code": "2085",
+      "property_type": "house",
+      "date": "2022-05-31",
+      "actual": 207750,
+      "predicted": 2388532,
+      "residual_pct": -91.3
+    },
+    {
+      "property_id": 3235344,
+      "address": "52 A LILLY PILLY LANE, TAPITALLEE",
+      "post_code": "2540",
+      "property_type": "house",
+      "date": "2022-06-10",
+      "actual": 1000000,
+      "predicted": 11484708,
+      "residual_pct": -91.3
+    },
+    {
+      "property_id": 974550,
+      "address": "1 WARRANE PL, CASTLE COVE",
+      "post_code": "2069",
+      "property_type": "house",
+      "date": "2022-03-10",
+      "actual": 300000,
+      "predicted": 3358728,
+      "residual_pct": -91.1
+    },
+    {
+      "property_id": 411044,
+      "address": "484 BATTERY RD, MOUNT COLLINS",
+      "post_code": "2794",
+      "property_type": "house",
+      "date": "2022-08-04",
+      "actual": 390000,
+      "predicted": 4359195,
+      "residual_pct": -91.1
+    },
+    {
+      "property_id": 58074,
+      "address": "51 KALINDA RD, BAR POINT",
+      "post_code": "2083",
+      "property_type": "house",
+      "date": "2023-09-14",
+      "actual": 220000,
+      "predicted": 2457896,
+      "residual_pct": -91.0
+    },
+    {
+      "property_id": 2057079,
+      "address": "209 DENISON ST, QUEENS PARK",
+      "post_code": "2022",
+      "property_type": "house",
+      "date": "2022-07-01",
+      "actual": 340000,
+      "predicted": 3785626,
+      "residual_pct": -91.0
+    },
+    {
+      "property_id": 3943800,
+      "address": "15 BRADY ST, BERKELEY",
+      "post_code": "2506",
+      "property_type": "house",
+      "date": "2023-01-16",
+      "actual": 1275000,
+      "predicted": 14033272,
+      "residual_pct": -90.9
+    },
+    {
+      "property_id": 3740057,
+      "address": "265 EUREKA RD, EUREKA",
+      "post_code": "2480",
+      "property_type": "house",
+      "date": "2023-01-27",
+      "actual": 200000,
+      "predicted": 2200719,
+      "residual_pct": -90.9
+    },
+    {
+      "property_id": 719285,
+      "address": "68 WOODLANDS RD, EAST LINDFIELD",
+      "post_code": "2070",
+      "property_type": "house",
+      "date": "2023-05-26",
+      "actual": 300000,
+      "predicted": 3297354,
+      "residual_pct": -90.9
+    },
+    {
+      "property_id": 971950,
+      "address": "111 SYDNEY ST, NORTH WILLOUGHBY",
+      "post_code": "2068",
+      "property_type": "house",
+      "date": "2023-12-18",
+      "actual": 340000,
+      "predicted": 3719167,
+      "residual_pct": -90.9
+    },
+    {
+      "property_id": 2064389,
+      "address": "15 LORD HOWE ST, DOVER HEIGHTS",
+      "post_code": "2030",
+      "property_type": "house",
+      "date": "2023-07-11",
+      "actual": 600000,
+      "predicted": 6562438,
+      "residual_pct": -90.9
+    },
+    {
+      "property_id": 52911,
+      "address": "2992 HAWKESBURY RVR, MARLOW",
+      "post_code": "2083",
+      "property_type": "house",
+      "date": "2022-06-24",
+      "actual": 1100000,
+      "predicted": 12016877,
+      "residual_pct": -90.8
+    },
+    {
+      "property_id": 2502623,
+      "address": "90 LEACOCKS LANE, CASULA",
+      "post_code": "2170",
+      "property_type": "house",
+      "date": "2023-04-13",
+      "actual": 1120000,
+      "predicted": 12141866,
+      "residual_pct": -90.8
+    },
+    {
+      "property_id": 42284,
+      "address": "8 DASHWOOD CL, WAMBERAL",
+      "post_code": "2260",
+      "property_type": "house",
+      "date": "2023-12-19",
+      "actual": 265000,
+      "predicted": 2861628,
+      "residual_pct": -90.7
+    },
+    {
+      "property_id": 3595029,
+      "address": "95 A BENT ST, LINDFIELD",
+      "post_code": "2070",
+      "property_type": "house",
+      "date": "2023-03-24",
+      "actual": 250000,
+      "predicted": 2682105,
+      "residual_pct": -90.7
+    },
+    {
+      "property_id": 571639,
+      "address": "1635 NACURRIE RD N, MOULAMEIN",
+      "post_code": "2733",
+      "property_type": "house",
+      "date": "2022-03-25",
+      "actual": 250000,
+      "predicted": 2681336,
+      "residual_pct": -90.7
+    },
+    {
+      "property_id": 1676391,
+      "address": "38 B SHELLEY DR, BYRON BAY",
+      "post_code": "2481",
+      "property_type": "house",
+      "date": "2023-10-03",
+      "actual": 202421,
+      "predicted": 2158824,
+      "residual_pct": -90.6
+    },
+    {
+      "property_id": 93668,
+      "address": "5156 WISEMANS FERRY RD, SPENCER",
+      "post_code": "2775",
+      "property_type": "house",
+      "date": "2023-11-09",
+      "actual": 405000,
+      "predicted": 4317490,
+      "residual_pct": -90.6
+    },
+    {
+      "property_id": 2839646,
+      "address": "75 A STEWART AVE, HAMMONDVILLE",
+      "post_code": "2170",
+      "property_type": "house",
+      "date": "2023-04-19",
+      "actual": 200000,
+      "predicted": 2118533,
+      "residual_pct": -90.6
+    },
+    {
+      "property_id": 2818123,
+      "address": "4946 WISEMANS FERRY RD, SPENCER",
+      "post_code": "2775",
+      "property_type": "house",
+      "date": "2022-11-28",
+      "actual": 780000,
+      "predicted": 8223452,
+      "residual_pct": -90.5
+    },
+    {
+      "property_id": 1325048,
+      "address": "48 SKARRATT ST N, SILVERWATER",
+      "post_code": "2128",
+      "property_type": "house",
+      "date": "2022-09-24",
+      "actual": 336750,
+      "predicted": 3544406,
+      "residual_pct": -90.5
+    },
+    {
+      "property_id": 1708613,
+      "address": "1513 CORAMBA RD, CORAMBA",
+      "post_code": "2450",
+      "property_type": "house",
+      "date": "2022-03-29",
+      "actual": 630000,
+      "predicted": 6624304,
+      "residual_pct": -90.5
+    },
+    {
+      "property_id": 1717458,
+      "address": "286 DEADMAN CREEK RD, COONGBAR",
+      "post_code": "2469",
+      "property_type": "house",
+      "date": "2022-08-22",
+      "actual": 200000,
+      "predicted": 2094115,
+      "residual_pct": -90.4
+    },
+    {
+      "property_id": 4133077,
+      "address": "59 GOODISON PDE, MARSDEN PARK",
+      "post_code": "2765",
+      "property_type": "house",
+      "date": "2022-02-01",
+      "actual": 2160000,
+      "predicted": 22507420,
+      "residual_pct": -90.4
+    },
+    {
+      "property_id": 2098467,
+      "address": "206 OXFORD ST, PADDINGTON",
+      "post_code": "2021",
+      "property_type": "house",
+      "date": "2022-03-01",
+      "actual": 280000,
+      "predicted": 2873478,
+      "residual_pct": -90.3
+    },
+    {
+      "property_id": 999050,
+      "address": "44 COASTERS RTT, COASTERS RETREAT",
+      "post_code": "2108",
+      "property_type": "house",
+      "date": "2022-08-22",
+      "actual": 400000,
+      "predicted": 4102954,
+      "residual_pct": -90.3
+    },
+    {
+      "property_id": 3199261,
+      "address": "395 UPPER BURRINGBAR RD, UPPER BURRINGBAR",
+      "post_code": "2483",
+      "property_type": "house",
+      "date": "2022-09-21",
+      "actual": 200000,
+      "predicted": 2049069,
+      "residual_pct": -90.2
+    },
+    {
+      "property_id": 2695681,
+      "address": "62 OLD BOMEN RD, CARTWRIGHTS HILL",
+      "post_code": "2650",
+      "property_type": "house",
+      "date": "2022-11-15",
+      "actual": 1700000,
+      "predicted": 17190414,
+      "residual_pct": -90.1
+    },
+    {
+      "property_id": 3157856,
+      "address": "37 BOLONG RD, BOMADERRY",
+      "post_code": "2541",
+      "property_type": "house",
+      "date": "2022-08-18",
+      "actual": 200000,
+      "predicted": 2002584,
+      "residual_pct": -90.0
+    },
+    {
+      "property_id": 2597867,
+      "address": "89 MENANGLE ST, PICTON",
+      "post_code": "2571",
+      "property_type": "house",
+      "date": "2022-08-01",
+      "actual": 276764,
+      "predicted": 2748088,
+      "residual_pct": -89.9
+    },
+    {
+      "property_id": 795493,
+      "address": "6 RIVER RD, WOLLSTONECRAFT",
+      "post_code": "2065",
+      "property_type": "house",
+      "date": "2023-11-21",
+      "actual": 485000,
+      "predicted": 4797905,
+      "residual_pct": -89.9
+    },
+    {
+      "property_id": 681139,
+      "address": "25 MASSEY ST, GLADESVILLE",
+      "post_code": "2111",
+      "property_type": "house",
+      "date": "2023-05-23",
+      "actual": 245000,
+      "predicted": 2414274,
+      "residual_pct": -89.9
+    },
+    {
+      "property_id": 625818,
+      "address": "7 ARCADIA RD, GALSTON",
+      "post_code": "2159",
+      "property_type": "house",
+      "date": "2023-09-05",
+      "actual": 330000,
+      "predicted": 3239608,
+      "residual_pct": -89.8
+    },
+    {
+      "property_id": 3268823,
+      "address": "1 DIXON ST, SYDNEY",
+      "post_code": "2000",
+      "property_type": "house",
+      "date": "2023-12-06",
+      "actual": 280500,
+      "predicted": 2751912,
+      "residual_pct": -89.8
+    },
+    {
+      "property_id": 661017,
+      "address": "5545 OLD NORTHERN RD, WISEMANS FERRY",
+      "post_code": "2775",
+      "property_type": "house",
+      "date": "2022-08-26",
+      "actual": 300000,
+      "predicted": 2939800,
+      "residual_pct": -89.8
+    },
+    {
+      "property_id": 3967443,
+      "address": "8/18 A ALBERT ST, EDGECLIFF",
+      "post_code": "2027",
+      "property_type": "unit",
+      "date": "2022-08-25",
+      "actual": 210000,
+      "predicted": 2046232,
+      "residual_pct": -89.7
+    },
+    {
+      "property_id": 1674916,
+      "address": "48 PARKWAY DR, EWINGSDALE",
+      "post_code": "2481",
+      "property_type": "house",
+      "date": "2023-09-01",
+      "actual": 280000,
+      "predicted": 2695948,
+      "residual_pct": -89.6
+    },
+    {
+      "property_id": 52921,
+      "address": "2972 HAWKESBURY RVR, MARLOW",
+      "post_code": "2775",
+      "property_type": "house",
+      "date": "2023-10-10",
+      "actual": 200000,
+      "predicted": 1922453,
+      "residual_pct": -89.6
+    },
+    {
+      "property_id": 1904411,
+      "address": "25 KIRRANG ST, WAREEMBA",
+      "post_code": "2046",
+      "property_type": "house",
+      "date": "2023-08-28",
+      "actual": 265000,
+      "predicted": 2540611,
+      "residual_pct": -89.6
+    },
+    {
+      "property_id": 748847,
+      "address": "127 SEAFORTH CRES, SEAFORTH",
+      "post_code": "2092",
+      "property_type": "house",
+      "date": "2022-04-14",
+      "actual": 350000,
+      "predicted": 3351420,
+      "residual_pct": -89.6
+    },
+    {
+      "property_id": 3117305,
+      "address": "2 PRIME DR, SEVEN HILLS",
+      "post_code": "2147",
+      "property_type": "house",
+      "date": "2022-05-31",
+      "actual": 788889,
+      "predicted": 7553032,
+      "residual_pct": -89.6
+    },
+    {
+      "property_id": 3117305,
+      "address": "2 PRIME DR, SEVEN HILLS",
+      "post_code": "2147",
+      "property_type": "house",
+      "date": "2022-05-31",
+      "actual": 788889,
+      "predicted": 7553032,
+      "residual_pct": -89.6
+    },
+    {
+      "property_id": 2053221,
+      "address": "328 BRONTE RD, WAVERLEY",
+      "post_code": "2024",
+      "property_type": "house",
+      "date": "2023-11-01",
+      "actual": 512940,
+      "predicted": 4888818,
+      "residual_pct": -89.5
+    },
+    {
+      "property_id": 73672,
+      "address": "3 KAROOL RD, MOONEY MOONEY CREEK",
+      "post_code": "2250",
+      "property_type": "house",
+      "date": "2022-01-12",
+      "actual": 875000,
+      "predicted": 8318491,
+      "residual_pct": -89.5
+    },
+    {
+      "property_id": 894393,
+      "address": "81 VIMIERA RD, EASTWOOD",
+      "post_code": "2122",
+      "property_type": "house",
+      "date": "2023-08-04",
+      "actual": 210000,
+      "predicted": 1992476,
+      "residual_pct": -89.5
+    },
+    {
+      "property_id": 2087370,
+      "address": "57 A FITZWILLIAM RD, VAUCLUSE",
+      "post_code": "2030",
+      "property_type": "house",
+      "date": "2023-09-15",
+      "actual": 825840,
+      "predicted": 7825276,
+      "residual_pct": -89.4
+    },
+    {
+      "property_id": 993364,
+      "address": "90 RICKARD RD, NORTH NARRABEEN",
+      "post_code": "2101",
+      "property_type": "house",
+      "date": "2022-01-12",
+      "actual": 250000,
+      "predicted": 2360604,
+      "residual_pct": -89.4
+    },
+    {
+      "property_id": 1575640,
+      "address": "13 CONWAY ST, MENAI",
+      "post_code": "2234",
+      "property_type": "house",
+      "date": "2022-11-23",
+      "actual": 250000,
+      "predicted": 2339902,
+      "residual_pct": -89.3
+    },
+    {
+      "property_id": 4166228,
+      "address": "GREENMANTLE RD, BIGGA",
+      "post_code": "2583",
+      "property_type": "house",
+      "date": "2022-03-23",
+      "actual": 880000,
+      "predicted": 8209833,
+      "residual_pct": -89.3
+    },
+    {
+      "property_id": 2576836,
+      "address": "302 ST MARYS RD, BERKSHIRE PARK",
+      "post_code": "2765",
+      "property_type": "house",
+      "date": "2023-12-21",
+      "actual": 300000,
+      "predicted": 2795507,
+      "residual_pct": -89.3
+    }
+  ]
+}

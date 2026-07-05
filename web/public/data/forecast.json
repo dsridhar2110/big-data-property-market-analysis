@@ -1,0 +1,327 @@
+{
+  "trend": {
+    "years": [
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "series": {
+      "house": {
+        "median": [
+          362500,
+          365000,
+          380000,
+          374000,
+          380000,
+          420000,
+          414000,
+          420000,
+          480000,
+          530000,
+          560000,
+          580000,
+          620000,
+          635500,
+          640000,
+          640000,
+          775000,
+          905000,
+          922500
+        ],
+        "n": [
+          117375,
+          123497,
+          143280,
+          117695,
+          133929,
+          119578,
+          116840,
+          115664,
+          151987,
+          170968,
+          161691,
+          150971,
+          149467,
+          122951,
+          115644,
+          139225,
+          172184,
+          114127,
+          104032
+        ]
+      },
+      "unit": {
+        "median": [
+          365000,
+          360000,
+          375000,
+          365000,
+          386000,
+          437000,
+          485000,
+          472500,
+          529000,
+          615000,
+          650000,
+          658000,
+          675000,
+          670000,
+          655000,
+          670000,
+          726000,
+          730000,
+          745000
+        ],
+        "n": [
+          48054,
+          51371,
+          65535,
+          59029,
+          69245,
+          58447,
+          66856,
+          54572,
+          83836,
+          88491,
+          80012,
+          65996,
+          65319,
+          50671,
+          51984,
+          53788,
+          74085,
+          54988,
+          56898
+        ]
+      }
+    },
+    "projection": {
+      "house": [
+        {
+          "year": 2024,
+          "median": 941946,
+          "projected": true
+        },
+        {
+          "year": 2025,
+          "median": 992435,
+          "projected": true
+        }
+      ],
+      "unit": [
+        {
+          "year": 2024,
+          "median": 748286,
+          "projected": true
+        },
+        {
+          "year": 2025,
+          "median": 760988,
+          "projected": true
+        }
+      ]
+    }
+  },
+  "hottest": [
+    {
+      "post_code": "2653",
+      "cagr_pct": 19.7,
+      "median_now": 540000,
+      "median_then": 220000,
+      "from_year": 2018,
+      "to_year": 2023,
+      "n": 447
+    },
+    {
+      "post_code": "2581",
+      "cagr_pct": 19.6,
+      "median_now": 750000,
+      "median_then": 306000,
+      "from_year": 2018,
+      "to_year": 2023,
+      "n": 614
+    },
+    {
+      "post_code": "2628",
+      "cagr_pct": 18.7,
+      "median_now": 625000,
+      "median_then": 265000,
+      "from_year": 2018,
+      "to_year": 2023,
+      "n": 531
+    },
+    {
+      "post_code": "2627",
+      "cagr_pct": 18.5,
+      "median_now": 900000,
+      "median_then": 385000,
+      "from_year": 2018,
+      "to_year": 2023,
+      "n": 1491
+    },
+    {
+      "post_code": "2329",
+      "cagr_pct": 17.8,
+      "median_now": 385000,
+      "median_then": 169950,
+      "from_year": 2018,
+      "to_year": 2023,
+      "n": 541
+    },
+    {
+      "post_code": "2586",
+      "cagr_pct": 17.1,
+      "median_now": 495000,
+      "median_then": 225000,
+      "from_year": 2018,
+      "to_year": 2023,
+      "n": 582
+    },
+    {
+      "post_code": "2335",
+      "cagr_pct": 16.9,
+      "median_now": 665000,
+      "median_then": 305000,
+      "from_year": 2018,
+      "to_year": 2023,
+      "n": 2518
+    },
+    {
+      "post_code": "2701",
+      "cagr_pct": 16.9,
+      "median_now": 437500,
+      "median_then": 200000,
+      "from_year": 2018,
+      "to_year": 2023,
+      "n": 499
+    },
+    {
+      "post_code": "2572",
+      "cagr_pct": 16.8,
+      "median_now": 870000,
+      "median_then": 400000,
+      "from_year": 2018,
+      "to_year": 2023,
+      "n": 1053
+    },
+    {
+      "post_code": "2647",
+      "cagr_pct": 16.7,
+      "median_now": 520000,
+      "median_then": 240000,
+      "from_year": 2018,
+      "to_year": 2023,
+      "n": 771
+    },
+    {
+      "post_code": "2557",
+      "cagr_pct": 15.6,
+      "median_now": 975000,
+      "median_then": 472500,
+      "from_year": 2018,
+      "to_year": 2023,
+      "n": 5393
+    },
+    {
+      "post_code": "2587",
+      "cagr_pct": 14.6,
+      "median_now": 395000,
+      "median_then": 200000,
+      "from_year": 2018,
+      "to_year": 2023,
+      "n": 445
+    }
+  ],
+  "coolest": [
+    {
+      "post_code": "2835",
+      "cagr_pct": -3.1,
+      "median_now": 192500,
+      "median_then": 225000,
+      "from_year": 2018,
+      "to_year": 2023,
+      "n": 684
+    },
+    {
+      "post_code": "2033",
+      "cagr_pct": -3.1,
+      "median_now": 975000,
+      "median_then": 1140000,
+      "from_year": 2018,
+      "to_year": 2023,
+      "n": 1162
+    },
+    {
+      "post_code": "2031",
+      "cagr_pct": -1.8,
+      "median_now": 1350000,
+      "median_then": 1480000,
+      "from_year": 2018,
+      "to_year": 2023,
+      "n": 4045
+    },
+    {
+      "post_code": "2008",
+      "cagr_pct": -1.8,
+      "median_now": 850000,
+      "median_then": 930000,
+      "from_year": 2018,
+      "to_year": 2023,
+      "n": 1346
+    },
+    {
+      "post_code": "2220",
+      "cagr_pct": -1.7,
+      "median_now": 763000,
+      "median_then": 830000,
+      "from_year": 2018,
+      "to_year": 2023,
+      "n": 3333
+    },
+    {
+      "post_code": "2113",
+      "cagr_pct": -1.7,
+      "median_now": 980000,
+      "median_then": 1070000,
+      "from_year": 2018,
+      "to_year": 2023,
+      "n": 5018
+    },
+    {
+      "post_code": "2195",
+      "cagr_pct": -1.6,
+      "median_now": 416000,
+      "median_then": 450000,
+      "from_year": 2018,
+      "to_year": 2023,
+      "n": 2176
+    },
+    {
+      "post_code": "2121",
+      "cagr_pct": -1.6,
+      "median_now": 870000,
+      "median_then": 942500,
+      "from_year": 2018,
+      "to_year": 2023,
+      "n": 4231
+    }
+  ],
+  "fit_years": 8,
+  "projected_years": 2
+}
